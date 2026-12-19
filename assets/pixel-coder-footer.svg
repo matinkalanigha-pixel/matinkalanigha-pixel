@@ -23,6 +23,6 @@
 <text x="600" y="54" text-anchor="middle" font-family="monospace" font-size="12" fill="#b9f8ce">matin@linux:~ — THANK_YOU.txt</text>
 <text x="600" y="111" text-anchor="middle" font-family="monospace" font-size="14" fill="#57ff9a">[ SYSTEM MESSAGE ]</text>
 <text x="600" y="158" text-anchor="middle" font-family="monospace" font-size="34" font-weight="bold" letter-spacing="2" fill="#c7ffda" filter="url(#glow)">THANKS FOR VISITING!</text>
-<rect x="887" y="135" width="11" height="29" rx="1" fill="#72ffa8"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
+<rect x="820" y="135" width="11" height="29" rx="1" fill="#72ffa8"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
 <text x="600" y="194" text-anchor="middle" font-family="monospace" font-size="13" fill="#69d995">Have a great day. Keep coding!</text>
 </svg>
