@@ -1,44 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
-<title id="title">Matin — Matrix coding workstation</title>
-<desc id="desc">A pixel-art Linux coding workstation with a monitor, a clearly visible mechanical keyboard, green Matrix code rain and a blinking terminal cursor.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Matin — Matrix developer workstation</title>
+<desc id="desc">A detailed pixel-art computer workstation with a bright code editor, a full readable keyboard, and animated Matrix code rain.</desc>
 <defs>
- <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07130c"/><stop offset="1" stop-color="#010503"/></linearGradient>
- <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#092416"/><stop offset="1" stop-color="#020a05"/></linearGradient>
- <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 7.5H8" stroke="#1b6037" stroke-width=".6" opacity=".28"/></pattern>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07150c"/><stop offset="1" stop-color="#010503"/></linearGradient>
+ <linearGradient id="monitor" x2="0" y2="1"><stop stop-color="#0a2918"/><stop offset="1" stop-color="#031008"/></linearGradient>
+ <pattern id="scan" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 5.5H6" stroke="#2a8a4e" opacity=".18"/></pattern>
  <filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1200" height="280" rx="18" fill="url(#bg)"/><rect width="1200" height="280" rx="18" fill="url(#grid)"/>
-<g font-family="monospace" font-size="14" fill="#35ff89" opacity=".55">
- <text x="50" y="-40">0101<tspan x="50" dy="17">1100</tspan><tspan x="50" dy="17">0011</tspan><tspan x="50" dy="17">1010</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 340" dur="6s" repeatCount="indefinite"/></text>
- <text x="180" y="-120">1<tspan x="180" dy="17">0</tspan><tspan x="180" dy="17">1</tspan><tspan x="180" dy="17">0</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 400" dur="8s" repeatCount="indefinite"/></text>
- <text x="1030" y="-90">101<tspan x="1030" dy="17">010</tspan><tspan x="1030" dy="17">111</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 370" dur="7s" repeatCount="indefinite"/></text>
- <text x="1140" y="-150">0<tspan x="1140" dy="17">1</tspan><tspan x="1140" dy="17">0</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 440" dur="9s" repeatCount="indefinite"/></text>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#scan)"/>
+<g font-family="monospace" font-size="14" fill="#39ff8c" opacity=".55">
+ <text x="42" y="-35">0101<tspan x="42" dy="17">1100</tspan><tspan x="42" dy="17">0011</tspan><tspan x="42" dy="17">1010</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 370" dur="6s" repeatCount="indefinite"/></text>
+ <text x="170" y="-100">1<tspan x="170" dy="17">0</tspan><tspan x="170" dy="17">1</tspan><tspan x="170" dy="17">0</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 430" dur="8s" repeatCount="indefinite"/></text>
+ <text x="1050" y="-75">101<tspan x="1050" dy="17">010</tspan><tspan x="1050" dy="17">111</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 390" dur="7s" repeatCount="indefinite"/></text>
+ <text x="1145" y="-150">0<tspan x="1145" dy="17">1</tspan><tspan x="1145" dy="17">0</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 460" dur="9s" repeatCount="indefinite"/></text>
 </g>
-<!-- terminal window -->
-<rect x="255" y="22" width="690" height="184" rx="10" fill="#020805" stroke="#24c96b" stroke-width="2"/>
-<path d="M255 54H945" stroke="#1b9c50"/><rect x="256" y="23" width="688" height="31" rx="9" fill="#10271a"/>
-<circle cx="276" cy="38" r="5" fill="#ff6058"/><circle cx="295" cy="38" r="5" fill="#ffc145"/><circle cx="314" cy="38" r="5" fill="#39d66f"/>
-<text x="600" y="43" text-anchor="middle" font-family="monospace" font-size="12" fill="#a8e8bd">matin@linux: ~/workspace</text>
-<g font-family="monospace" font-size="17">
- <text x="282" y="86" fill="#4dff91">$ ./start_coding.sh</text>
- <text x="282" y="116" fill="#b8ffd0">Initializing workspace...</text>
- <text x="282" y="146" fill="#8ce9ff">Languages: <tspan fill="#d9ff8c">C  C++  Python</tspan></text>
- <text x="282" y="176" fill="#8ce9ff">Platform: <tspan fill="#d9ff8c">Linux</tspan></text>
- <rect x="282" y="185" width="10" height="15" fill="#54ff96"><animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/></rect>
+<!-- display -->
+<rect x="292" y="18" width="616" height="196" rx="11" fill="#020805" stroke="#38e981" stroke-width="2.5"/>
+<rect x="302" y="29" width="596" height="174" rx="4" fill="url(#monitor)"/>
+<rect x="302" y="29" width="596" height="174" rx="4" fill="url(#scan)"/>
+<path d="M302 57H898" stroke="#287b49"/>
+<rect x="302" y="29" width="596" height="28" fill="#10271a"/>
+<circle cx="319" cy="43" r="5" fill="#ff6058"/><circle cx="337" cy="43" r="5" fill="#ffc145"/><circle cx="355" cy="43" r="5" fill="#39d66f"/>
+<text x="600" y="47" text-anchor="middle" font-family="monospace" font-size="11" fill="#b9f8ce">MATIN@LINUX  —  VS CODE  —  developer.py</text>
+<!-- editor gutter -->
+<rect x="302" y="58" width="35" height="145" fill="#07170d"/>
+<g font-family="monospace" font-size="13">
+ <g fill="#478b5e" text-anchor="end"><text x="329" y="79">01</text><text x="329" y="99">02</text><text x="329" y="119">03</text><text x="329" y="139">04</text><text x="329" y="159">05</text><text x="329" y="179">06</text><text x="329" y="199">07</text></g>
+ <text x="350" y="79" fill="#8be9fd">class <tspan fill="#f1fa8c">Developer</tspan>:</text>
+ <text x="370" y="99" fill="#f8f8f2">languages = [<tspan fill="#f1fa8c">"C"</tspan>, <tspan fill="#f1fa8c">"C++"</tspan>, <tspan fill="#f1fa8c">"Python"</tspan>]</text>
+ <text x="370" y="119" fill="#f8f8f2">platform = <tspan fill="#f1fa8c">"Linux"</tspan></text>
+ <text x="370" y="139" fill="#ff79c6">def <tspan fill="#50fa7b">build</tspan>(idea):</text>
+ <text x="390" y="159" fill="#f8f8f2">code = <tspan fill="#8be9fd">write</tspan>(idea)</text>
+ <text x="390" y="179" fill="#f8f8f2">tests = <tspan fill="#8be9fd">run_tests</tspan>(code)</text>
+ <text x="390" y="199" fill="#f1fa8c">return improve(code, tests)</text>
 </g>
+<rect x="350" y="203" width="8" height="2" fill="#5dffa0"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
 <!-- monitor stand -->
-<path d="M560 206H640L656 222H544Z" fill="#174d2b" stroke="#32d978" stroke-width="2"/>
-<path d="M525 223H675L691 232H509Z" fill="#0d321c" stroke="#32d978" stroke-width="2"/>
-<!-- desk and full keyboard -->
-<path d="M220 235H980L1015 260H185Z" fill="#0b2918" stroke="#28b866" stroke-width="2"/>
-<g transform="translate(420 225)" stroke="#58ed91" stroke-width="1">
- <path d="M0 0H360L390 31H-30Z" fill="#07130c"/>
+<path d="M560 214H640L654 233H546Z" fill="#14502b" stroke="#39e879" stroke-width="2"/>
+<path d="M515 232H685L700 241H500Z" fill="#0b321b" stroke="#39e879" stroke-width="2"/>
+<!-- desk -->
+<path d="M210 245H990L1020 270H180Z" fill="#0b2918" stroke="#28b866" stroke-width="2"/>
+<!-- large keyboard with individually outlined keycaps -->
+<g transform="translate(385 237)" stroke="#5be995" stroke-width="1">
+ <path d="M0 0H430L455 34H-25Z" fill="#030a06"/>
  <g fill="#17482a">
-  <path d="M10 4h27v7H10zM43 4h27v7H43zM76 4h27v7H76zM109 4h27v7H109zM142 4h27v7H142zM175 4h27v7H175zM208 4h27v7H208zM241 4h27v7H241zM274 4h27v7H274zM307 4h27v7H307z"/>
-  <path d="M4 14h30v7H4zM40 14h30v7H40zM76 14h30v7H76zM112 14h30v7H112zM148 14h30v7H148zM184 14h30v7H184zM220 14h30v7H220zM256 14h30v7H256zM292 14h30v7H292z"/>
-  <path d="M-2 24h45v5H-2zM49 24h180v5H49zM235 24h45v5H235zM286 24h45v5H286z"/>
+  <rect x="8" y="4" width="26" height="8" rx="2"/><rect x="39" y="4" width="26" height="8" rx="2"/><rect x="70" y="4" width="26" height="8" rx="2"/><rect x="101" y="4" width="26" height="8" rx="2"/><rect x="132" y="4" width="26" height="8" rx="2"/><rect x="163" y="4" width="26" height="8" rx="2"/><rect x="194" y="4" width="26" height="8" rx="2"/><rect x="225" y="4" width="26" height="8" rx="2"/><rect x="256" y="4" width="26" height="8" rx="2"/><rect x="287" y="4" width="26" height="8" rx="2"/><rect x="318" y="4" width="26" height="8" rx="2"/><rect x="349" y="4" width="26" height="8" rx="2"/><rect x="380" y="4" width="26" height="8" rx="2"/>
+  <rect x="12" y="15" width="30" height="8" rx="2"/><rect x="47" y="15" width="30" height="8" rx="2"/><rect x="82" y="15" width="30" height="8" rx="2"/><rect x="117" y="15" width="30" height="8" rx="2"/><rect x="152" y="15" width="30" height="8" rx="2"/><rect x="187" y="15" width="30" height="8" rx="2"/><rect x="222" y="15" width="30" height="8" rx="2"/><rect x="257" y="15" width="30" height="8" rx="2"/><rect x="292" y="15" width="30" height="8" rx="2"/><rect x="327" y="15" width="30" height="8" rx="2"/><rect x="362" y="15" width="30" height="8" rx="2"/>
+  <rect x="18" y="26" width="42" height="6" rx="2"/><rect x="66" y="26" width="230" height="6" rx="2"/><rect x="302" y="26" width="42" height="6" rx="2"/><rect x="350" y="26" width="55" height="6" rx="2"/>
  </g>
- <g fill="#b7ffd0" font-family="monospace" font-size="5" stroke="none"><text x="18" y="10">Q</text><text x="51" y="10">W</text><text x="84" y="10">E</text><text x="117" y="10">R</text><text x="150" y="10">T</text><text x="183" y="10">Y</text><text x="216" y="10">U</text><text x="249" y="10">I</text><text x="282" y="10">O</text><text x="315" y="10">P</text><text x="14" y="20">A</text><text x="50" y="20">S</text><text x="86" y="20">D</text><text x="122" y="20">F</text><text x="158" y="20">G</text><text x="194" y="20">H</text><text x="230" y="20">J</text><text x="266" y="20">K</text><text x="302" y="20">L</text><text x="126" y="29">SPACE</text></g>
+ <g fill="#d1ffe1" font-family="monospace" font-size="6" stroke="none" text-anchor="middle">
+  <text x="21" y="10">1</text><text x="52" y="10">2</text><text x="83" y="10">3</text><text x="114" y="10">4</text><text x="145" y="10">5</text><text x="176" y="10">6</text><text x="207" y="10">7</text><text x="238" y="10">8</text><text x="269" y="10">9</text><text x="300" y="10">0</text><text x="331" y="10">-</text><text x="362" y="10">=</text><text x="393" y="10">⌫</text>
+  <text x="27" y="21">TAB</text><text x="62" y="21">Q</text><text x="97" y="21">W</text><text x="132" y="21">E</text><text x="167" y="21">R</text><text x="202" y="21">T</text><text x="237" y="21">Y</text><text x="272" y="21">U</text><text x="307" y="21">I</text><text x="342" y="21">O</text><text x="377" y="21">P</text>
+  <text x="174" y="31">SPACE</text>
+ </g>
 </g>
-<text x="600" y="274" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="4" fill="#62ff9e" filter="url(#glow)">VISION // CODE // CREATE // REPEAT</text>
+<text x="600" y="291" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="4" fill="#62ff9e" filter="url(#glow)">VISION // CODE // CREATE // REPEAT</text>
 </svg>
