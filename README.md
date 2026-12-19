@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://capsule-render.vercel.app/api?type=venom&color=0:020B08,38:064E3B,72:008F5A,100:02140D&height=245&section=header&text=%3E_%20MATIN&fontSize=72&fontColor=B7FFCE&fontFamily=Fira%20Code&fontAlignY=37&desc=0101%20%2F%2F%20VISION%20%2F%2F%20CODE%20IN%20PROGRESS%20%2F%2F%201010&descAlignY=62&descSize=14&animation=twinkling" width="100%" alt="Animated Matrix-inspired pixel coder header - click to browse repositories"/></a>
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/pixel-coding-terminal.svg" width="100%" alt="Animated pixel-art coding terminal"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=5200&pause=1700&color=38BDF8&center=true&vCenter=true&width=700&fadeOut=true&fadeOutDelay=900&lines=Python+%7C+C+%7C+C%2B%2B;Linux+%26+Open+Source;Artificial+Intelligence+%26+Machine+Learning;Robotics+%26+Simulation;Creating+%2E+Experimenting+%2E+Improving;Building+Projects+That+Matter" alt="Animated typing introduction"/>
 
@@ -135,7 +135,7 @@ I enjoy solving problems, experimenting with ideas, and turning concepts into wo
 
 <div align="center">
 
-<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Explore Matin's source code"><img src="https://capsule-render.vercel.app/api?type=venom&color=0:02140D,38:008F5A,72:064E3B,100:020B08&height=205&section=footer&text=SYSTEM%20%2F%2F%20EXIT&fontSize=34&fontColor=B7FFCE&fontFamily=Fira%20Code&fontAlignY=40&desc=0101%20%2F%2F%20KEEP%20LEARNING%20%2F%2F%20KEEP%20BUILDING%20%2F%2F%201010&descAlignY=67&descSize=13&animation=twinkling" width="100%" alt="Animated Matrix-inspired pixel coder footer - click to explore repositories"/></a>
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/pixel-coding-terminal.svg" width="100%" alt="Animated pixel-art coding terminal"/></a>
 
 <br/>
 
