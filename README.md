@@ -92,18 +92,6 @@ I enjoy working with Python, C, and C++, exploring Linux, and developing project
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-<img src="https://gitshine.com/trophy?username=matinkalanigha-pixel&theme=tokyonight&row=1&column=6&margin-w=10" width="100%" alt="GitHub Trophies for matin"/>
-</a>
-
-</div>
-
----
-
 ## 📈 Contribution Graph
 
 <div align="center">
@@ -126,6 +114,6 @@ I enjoy working with Python, C, and C++, exploring Linux, and developing project
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:0F172A,100:020617&height=140&section=footer&animation=twinkling" width="100%" alt="Profile footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:0F172A,100:020617&height=160&section=footer&text=THANKS%20FOR%20VISITING&fontSize=26&fontColor=FFFFFF&fontAlignY=70&animation=twinkling" width="100%" alt="Profile footer"/>
 
 </div>
