@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112" role="img" aria-labelledby="title desc">
 <title id="title">Matrix terminal typing animation</title>
-<desc id="desc">A clean terminal line types C, C++ and Python with a green cursor. Subtle Matrix code falls in the background.</desc>
+<desc id="desc">A single terminal prompt types C, C++ and Python with a green cursor over a subtle falling-code background.</desc>
 <defs>
  <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#06190d"/><stop offset="1" stop-color="#010603"/></linearGradient>
- <clipPath id="typingReveal"><rect x="80" y="43" width="0" height="34"><animate attributeName="width" values="0;225;225;0" keyTimes="0;0.52;0.82;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+ <clipPath id="typingReveal"><rect x="82" y="43" width="0" height="32"><animate attributeName="width" values="0;214;214;0" keyTimes="0;0.48;0.82;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
 </defs>
 <rect x="1" y="1" width="998" height="110" rx="10" fill="url(#panel)" stroke="#1b8b4b" stroke-width="1.5"/>
-<g font-family="monospace" font-size="12" fill="#26e879" opacity=".42">
+<g font-family="monospace" font-size="12" fill="#26e879" opacity=".38">
  <text x="22" y="-22">0101<tspan x="22" dy="13">1100</tspan><tspan x="22" dy="13">0011</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 150" dur="5s" repeatCount="indefinite"/></text>
  <text x="950" y="-50">1<tspan x="950" dy="13">0</tspan><tspan x="950" dy="13">1</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 165" dur="6s" repeatCount="indefinite"/></text>
  <text x="790" y="-65">101<tspan x="790" dy="13">010</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 170" dur="7s" repeatCount="indefinite"/></text>
@@ -14,9 +14,9 @@
 <path d="M18 10H982M18 101H982" stroke="#176b3b" opacity=".6"/>
 <text x="34" y="28" font-family="monospace" font-size="13" fill="#55ff9a">matin@linux:~$</text>
 <text x="34" y="68" font-family="monospace" font-size="22" font-weight="600" fill="#62ff9e">&gt;_</text>
-<text x="80" y="68" font-family="monospace" font-size="22" font-weight="600" fill="#c3ffd7" clip-path="url(#typingReveal)">C / C++ / Python</text>
-<rect x="80" y="49" width="12" height="24" rx="1" fill="#70ff9f">
- <animate attributeName="x" values="80;305;305;80" keyTimes="0;0.52;0.82;1" dur="8s" repeatCount="indefinite"/>
- <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.52;0.82;0.99;1" dur="8s" repeatCount="indefinite"/>
+<text x="82" y="68" font-family="monospace" font-size="20" font-weight="600" fill="#c3ffd7" clip-path="url(#typingReveal)">C / C++ / Python</text>
+<rect x="82" y="48" width="11" height="25" rx="1" fill="#70ff9f">
+ <animate attributeName="x" values="82;296;296;82" keyTimes="0;0.48;0.82;1" dur="8s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.48;0.82;0.99;1" dur="8s" repeatCount="indefinite"/>
 </rect>
 </svg>
