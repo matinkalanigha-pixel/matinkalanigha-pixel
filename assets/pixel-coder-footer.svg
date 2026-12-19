@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="245" viewBox="0 0 1200 245" role="img" aria-labelledby="t d">
+<title id="t">Matin pixel coder footer</title><desc id="d">Pixel-art developer coding at a desk, with animated typing hands and terminal cursor.</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07120b"/><stop offset="1" stop-color="#020604"/></linearGradient>
+ <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" fill="none" stroke="#1c693c" stroke-width=".5" opacity=".25"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="245" rx="18" fill="url(#bg)"/><rect width="1200" height="245" rx="18" fill="url(#grid)"/>
+<g fill="#2bff85" opacity=".45" font-family="monospace" font-size="12">
+ <text x="42" y="30">01001010 01100001 01110110</text><text x="840" y="32">while (learning) { build(); }</text>
+ <text x="58" y="210">sudo make progress</text><text x="915" y="212">return 0;</text>
+</g>
+<!-- desk -->
+<path d="M250 184H950L985 205H215Z" fill="#123c25" stroke="#39d978" stroke-width="2"/>
+<path d="M330 205V225M870 205V225" stroke="#2d9955" stroke-width="8"/>
+<!-- monitor -->
+<rect x="425" y="25" width="350" height="135" rx="8" fill="#020805" stroke="#39e879" stroke-width="3"/>
+<rect x="437" y="38" width="326" height="108" fill="#071b10"/>
+<g font-family="monospace" font-size="13" fill="#67ff9d">
+ <text x="452" y="61">$ python3 project.py</text><text x="452" y="86" fill="#a4ffc4">def create_something():</text><text x="470" y="108" fill="#d5ffe3">keep_learning()</text><text x="470" y="130" fill="#d5ffe3">keep_building()</text>
+ <rect x="452" y="137" width="8" height="3" fill="#65ff9e"><animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/></rect>
+</g>
+<path d="M570 160H630L645 184H555Z" fill="#176238" stroke="#39e879" stroke-width="2"/>
+<!-- pixel coder -->
+<g shape-rendering="crispEdges">
+ <rect x="548" y="76" width="104" height="12" fill="#07110b"/>
+ <rect x="560" y="60" width="80" height="20" fill="#0b2b18"/>
+ <rect x="570" y="44" width="60" height="20" fill="#0b2b18"/>
+ <rect x="580" y="51" width="12" height="7" fill="#75ffad"/><rect x="608" y="51" width="12" height="7" fill="#75ffad"/>
+ <rect x="588" y="67" width="24" height="6" fill="#39e879"/>
+ <rect x="555" y="88" width="90" height="58" fill="#0b321c"/>
+ <rect x="530" y="112" width="25" height="13" fill="#0b321c"/><rect x="645" y="112" width="25" height="13" fill="#0b321c"/>
+ <rect x="520" y="124" width="36" height="8" fill="#69ff9f"><animate attributeName="y" values="124;119;124" dur=".42s" repeatCount="indefinite"/></rect>
+ <rect x="644" y="124" width="36" height="8" fill="#69ff9f"><animate attributeName="y" values="119;124;119" dur=".42s" repeatCount="indefinite"/></rect>
+</g>
+<g font-family="monospace" text-anchor="middle" filter="url(#glow)">
+ <text x="600" y="235" font-size="17" letter-spacing="4" fill="#baffd2">THANKS FOR VISITING  //  KEEP BUILDING</text>
+</g>
+</svg>
