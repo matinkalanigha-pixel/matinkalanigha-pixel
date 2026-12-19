@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="92" viewBox="0 0 1000 92" role="img" aria-labelledby="t d">
+<title id="t">Matrix-style animated developer introduction</title>
+<desc id="d">Green terminal text cycles through programming languages, Linux and software development with falling code and a blinking cursor.</desc>
+<rect width="1000" height="92" rx="8" fill="#030a06" opacity=".96"/>
+<g font-family="monospace" font-size="12" fill="#24e879" opacity=".55">
+ <text x="30" y="-20">0101<tspan x="30" dy="13">1100</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 120" dur="4s" repeatCount="indefinite"/></text>
+ <text x="950" y="-35">1<tspan x="950" dy="13">0</tspan><tspan x="950" dy="13">1</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 140" dur="5s" repeatCount="indefinite"/></text>
+</g>
+<g font-family="monospace" font-size="23" font-weight="600" fill="#74ffad" text-anchor="middle">
+ <text x="500" y="54" opacity="0">&gt;_ C  /  C++  /  PYTHON<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.28;.36;1" dur="12s" repeatCount="indefinite"/></text>
+ <text x="500" y="54" opacity="0">&gt;_ LINUX  //  OPEN SOURCE<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.36;.44;.62;.70;1" dur="12s" repeatCount="indefinite"/></text>
+ <text x="500" y="54" opacity="0">&gt;_ BUILD  //  TEST  //  IMPROVE<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.70;.78;.94;.98;1" dur="12s" repeatCount="indefinite"/></text>
+</g>
+<rect x="804" y="34" width="11" height="25" fill="#70ffa8"><animate attributeName="opacity" values="1;0;1" dur=".85s" repeatCount="indefinite"/></rect>
+<path d="M15 8H985M15 84H985" stroke="#176b3b" opacity=".65"/>
+</svg>
