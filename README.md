@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/pixel-coding-terminal.svg?v=20261219-5" width="100%" alt="Animated pixel-art coding terminal"/></a>
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/pixel-coding-terminal.svg?v=20261219-6" width="100%" alt="Animated pixel-art coding terminal"/></a>
 
 <img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/matrix-typing.svg?v=20261219-4" width="100%" alt="Animated Matrix-style terminal introduction"/>
 
