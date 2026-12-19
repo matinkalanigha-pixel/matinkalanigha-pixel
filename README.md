@@ -46,45 +46,6 @@ I enjoy solving problems, experimenting with ideas, and turning concepts into wo
 
 ---
 
-## 🚀 Featured Projects
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" align="center">
-<h3><a href="https://github.com/matinkalanigha-pixel/rcj-soccer-sim">⚽ RCJ Soccer Simulation</a></h3>
-<a href="https://github.com/matinkalanigha-pixel/rcj-soccer-sim">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=rcj-soccer-sim&theme=tokyonight&hide_border=true" width="100%" alt="RCJ Soccer Simulation"/>
-</a>
-</td>
-<td width="50%" align="center">
-<h3><a href="https://github.com/matinkalanigha-pixel/telegram-group-bot">🤖 Telegram Group Bot</a></h3>
-<a href="https://github.com/matinkalanigha-pixel/telegram-group-bot">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=telegram-group-bot&theme=tokyonight&hide_border=true" width="100%" alt="Telegram Group Bot"/>
-</a>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-<h3><a href="https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES">👁️ CRIMSON ASCII EYES</a></h3>
-<a href="https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=CRIMSON-ASCII-EYES&theme=tokyonight&hide_border=true" width="100%" alt="CRIMSON ASCII EYES"/>
-</a>
-</td>
-<td width="50%" align="center">
-<h3><a href="https://github.com/matinkalanigha-pixel/Spider-Summary-Browser">🕷️ Spider Summary Browser</a></h3>
-<a href="https://github.com/matinkalanigha-pixel/Spider-Summary-Browser">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=Spider-Summary-Browser&theme=tokyonight&hide_border=true" width="100%" alt="Spider Summary Browser"/>
-</a>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
 ## 📊 GitHub Statistics
 
 <div align="center">
