@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-AI%20%26%20ROBOTICS-2563EB?style=for-the-badge" alt="Focus badge"/>
+<img src="https://img.shields.io/badge/BUILDING-AI%20%7C%20ROBOTICS%20%7C%20SOFTWARE-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Building in AI, robotics and software badge"/>
 <img src="https://img.shields.io/badge/PLATFORM-LINUX-0F172A?style=for-the-badge&logo=linux&logoColor=white" alt="Linux badge"/>
 <img src="https://img.shields.io/badge/LANGUAGES-PYTHON%20%7C%20C%20%7C%20C++-1D4ED8?style=for-the-badge" alt="Languages badge"/>
 
@@ -16,9 +16,16 @@
 
 ## 👨‍💻 About Me
 
-I'm Matin, a developer interested in building software, exploring artificial intelligence, and understanding how intelligent systems work.
+Hey! I'm Matin — a developer who enjoys turning curious ideas into real, working projects.
 
-I enjoy working with Python, C, and C++, exploring Linux, and developing projects related to AI, robotics, and software engineering.
+I work mainly with **Python, C, and C++** on **Linux**, and I'm especially interested in:
+- 🤖 **Artificial Intelligence** — experimenting with intelligent systems and practical AI tools.
+- ⚽ **Robotics & Simulation** — exploring strategy, decision-making, and simulated environments.
+- 🕷️ **Creative Software Projects** — building tools, automation, browser utilities, and visual experiments.
+
+I learn by building, testing, breaking things, and improving them. I value understanding how things work under the hood—not just making them run.
+
+**Always curious. Always building.**
 
 ---
 
