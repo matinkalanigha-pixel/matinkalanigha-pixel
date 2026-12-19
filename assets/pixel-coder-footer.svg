@@ -1,48 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
-<title id="title">Matrix workstation — Thanks for visiting</title>
-<desc id="desc">A clean pixel-art computer monitor showing a glowing Thanks for visiting message, with a clearly visible mechanical keyboard and subtle Matrix code rain.</desc>
+<title id="title">Thanks for visiting Matin's GitHub profile</title>
+<desc id="desc">A single glowing green Matrix-style computer monitor displaying a thank-you message.</desc>
 <defs>
  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07150c"/><stop offset="1" stop-color="#010503"/></linearGradient>
- <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#092719"/><stop offset="1" stop-color="#020805"/></linearGradient>
- <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 7.5H8" stroke="#1b6037" stroke-width=".6" opacity=".25"/></pattern>
- <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#0b321c"/><stop offset="1" stop-color="#020805"/></linearGradient>
+ <pattern id="scan" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 6.5H7" stroke="#2b9852" stroke-width=".6" opacity=".2"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1200" height="280" rx="18" fill="url(#bg)"/><rect width="1200" height="280" rx="18" fill="url(#grid)"/>
-<g font-family="monospace" font-size="13" fill="#35ff89" opacity=".5">
- <text x="60" y="-25">0101<tspan x="60" dy="15">1100</tspan><tspan x="60" dy="15">0011</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 330" dur="6s" repeatCount="indefinite"/></text>
- <text x="1120" y="-80">1<tspan x="1120" dy="15">0</tspan><tspan x="1120" dy="15">1</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 390" dur="7s" repeatCount="indefinite"/></text>
- <text x="180" y="-100">1010<tspan x="180" dy="15">0110</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 410" dur="8s" repeatCount="indefinite"/></text>
- <text x="1010" y="-40">0011<tspan x="1010" dy="15">1100</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 350" dur="5.5s" repeatCount="indefinite"/></text>
+<rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+<g font-family="monospace" font-size="13" fill="#35ff89" opacity=".42">
+ <text x="90" y="-20">0101<tspan x="90" dy="15">1100</tspan><tspan x="90" dy="15">0011</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 330" dur="7s" repeatCount="indefinite"/></text>
+ <text x="1080" y="-70">1<tspan x="1080" dy="15">0</tspan><tspan x="1080" dy="15">1</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 380" dur="8s" repeatCount="indefinite"/></text>
+ <text x="230" y="-90">1010<tspan x="230" dy="15">0110</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 390" dur="9s" repeatCount="indefinite"/></text>
+ <text x="970" y="-35">0011<tspan x="970" dy="15">1100</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 350" dur="6s" repeatCount="indefinite"/></text>
 </g>
-<!-- monitor -->
-<rect x="310" y="20" width="580" height="180" rx="12" fill="#020805" stroke="#35df79" stroke-width="3"/>
-<rect x="322" y="32" width="556" height="156" rx="5" fill="url(#screen)"/>
-<rect x="322" y="32" width="556" height="156" rx="5" fill="url(#grid)"/>
-<rect x="322" y="32" width="556" height="26" rx="5" fill="#10271a"/>
-<circle cx="340" cy="45" r="5" fill="#ff6058"/><circle cx="358" cy="45" r="5" fill="#ffc145"/><circle cx="376" cy="45" r="5" fill="#39d66f"/>
-<text x="600" y="49" text-anchor="middle" font-family="monospace" font-size="11" fill="#b9f8ce">matin@linux: ~/workspace — terminal</text>
-<text x="600" y="91" text-anchor="middle" font-family="monospace" font-size="13" fill="#52ff98">matin@linux:~$ echo " "</text>
-<text x="600" y="133" text-anchor="middle" font-family="monospace" font-size="29" font-weight="bold" letter-spacing="2" fill="#baffd2" filter="url(#glow)">THANKS FOR VISITING</text>
-<rect x="846" y="113" width="10" height="24" fill="#62ff9e"><animate attributeName="opacity" values="1;0;1" dur=".85s" repeatCount="indefinite"/></rect>
-<text x="600" y="164" text-anchor="middle" font-family="monospace" font-size="12" fill="#54d989">KEEP LEARNING  //  KEEP BUILDING</text>
-<!-- monitor stand -->
-<path d="M560 200H640L654 222H546Z" fill="#14502b" stroke="#39e879" stroke-width="2"/>
-<path d="M510 220H690L705 230H495Z" fill="#0b321b" stroke="#39e879" stroke-width="2"/>
-<!-- desk -->
-<path d="M205 232H995L1020 255H180Z" fill="#0b2918" stroke="#28b866" stroke-width="2"/>
-<!-- keyboard with visible individual keys -->
-<g transform="translate(400 228)" stroke="#5be995" stroke-width="1">
- <path d="M0 0H400L420 34H-20Z" fill="#030a06"/>
- <g fill="#17482a">
-  <rect x="8" y="4" width="24" height="8" rx="2"/><rect x="37" y="4" width="24" height="8" rx="2"/><rect x="66" y="4" width="24" height="8" rx="2"/><rect x="95" y="4" width="24" height="8" rx="2"/><rect x="124" y="4" width="24" height="8" rx="2"/><rect x="153" y="4" width="24" height="8" rx="2"/><rect x="182" y="4" width="24" height="8" rx="2"/><rect x="211" y="4" width="24" height="8" rx="2"/><rect x="240" y="4" width="24" height="8" rx="2"/><rect x="269" y="4" width="24" height="8" rx="2"/><rect x="298" y="4" width="24" height="8" rx="2"/><rect x="327" y="4" width="24" height="8" rx="2"/><rect x="356" y="4" width="24" height="8" rx="2"/>
-  <rect x="12" y="15" width="29" height="8" rx="2"/><rect x="46" y="15" width="29" height="8" rx="2"/><rect x="80" y="15" width="29" height="8" rx="2"/><rect x="114" y="15" width="29" height="8" rx="2"/><rect x="148" y="15" width="29" height="8" rx="2"/><rect x="182" y="15" width="29" height="8" rx="2"/><rect x="216" y="15" width="29" height="8" rx="2"/><rect x="250" y="15" width="29" height="8" rx="2"/><rect x="284" y="15" width="29" height="8" rx="2"/><rect x="318" y="15" width="29" height="8" rx="2"/><rect x="352" y="15" width="29" height="8" rx="2"/>
-  <rect x="18" y="26" width="48" height="6" rx="2"/><rect x="72" y="26" width="250" height="6" rx="2"/><rect x="328" y="26" width="65" height="6" rx="2"/>
- </g>
- <g fill="#d1ffe1" font-family="monospace" font-size="6" stroke="none" text-anchor="middle">
-  <text x="20" y="10">1</text><text x="49" y="10">2</text><text x="78" y="10">3</text><text x="107" y="10">4</text><text x="136" y="10">5</text><text x="165" y="10">6</text><text x="194" y="10">7</text><text x="223" y="10">8</text><text x="252" y="10">9</text><text x="281" y="10">0</text><text x="310" y="10">-</text><text x="339" y="10">=</text><text x="368" y="10">⌫</text>
-  <text x="26" y="21">TAB</text><text x="60" y="21">Q</text><text x="94" y="21">W</text><text x="128" y="21">E</text><text x="162" y="21">R</text><text x="196" y="21">T</text><text x="230" y="21">Y</text><text x="264" y="21">U</text><text x="298" y="21">I</text><text x="332" y="21">O</text><text x="366" y="21">P</text>
-  <text x="197" y="31">SPACE</text>
- </g>
-</g>
-<text x="600" y="276" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="4" fill="#62ff9e">THANK YOU FOR STOPPING BY</text>
+<!-- single monitor -->
+<rect x="245" y="22" width="710" height="214" rx="14" fill="#020805" stroke="#36e77d" stroke-width="4"/>
+<rect x="258" y="35" width="684" height="188" rx="7" fill="url(#screen)"/>
+<rect x="258" y="35" width="684" height="188" rx="7" fill="url(#scan)"/>
+<rect x="258" y="35" width="684" height="31" rx="6" fill="#10291a"/>
+<circle cx="279" cy="50" r="5" fill="#ff6058"/><circle cx="298" cy="50" r="5" fill="#ffc145"/><circle cx="317" cy="50" r="5" fill="#39d66f"/>
+<text x="600" y="54" text-anchor="middle" font-family="monospace" font-size="12" fill="#b9f8ce">matin@linux:~ — THANK_YOU.txt</text>
+<text x="600" y="111" text-anchor="middle" font-family="monospace" font-size="14" fill="#57ff9a">[ SYSTEM MESSAGE ]</text>
+<text x="600" y="158" text-anchor="middle" font-family="monospace" font-size="34" font-weight="bold" letter-spacing="2" fill="#c7ffda" filter="url(#glow)">THANKS FOR VISITING!</text>
+<rect x="887" y="135" width="11" height="29" rx="1" fill="#72ffa8"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
+<text x="600" y="194" text-anchor="middle" font-family="monospace" font-size="13" fill="#69d995">Have a great day. Keep coding!</text>
 </svg>
