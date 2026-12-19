@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
 <title id="title">Matin — Matrix developer workstation</title>
-<desc id="desc">A Matrix-style pixel-art workstation with a code editor where the C, C++ and Python line is typed character by character by a green cursor.</desc>
+<desc id="desc">A Matrix-style pixel-art workstation. Seven complete code lines are revealed sequentially by a green typing cursor, once per page load.</desc>
 <defs>
  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07150c"/><stop offset="1" stop-color="#010503"/></linearGradient>
  <linearGradient id="monitor" x2="0" y2="1"><stop stop-color="#0a2918"/><stop offset="1" stop-color="#031008"/></linearGradient>
