@@ -31,7 +31,7 @@ I enjoy solving problems, experimenting with ideas, and turning concepts into wo
 <a href="https://github.com/gcc-mirror/gcc" title="C / GCC"><img src="https://skillicons.dev/icons?i=c&theme=dark" height="48" alt="C"/></a>&nbsp;
 <a href="https://github.com/llvm/llvm-project" title="C++ / LLVM"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="48" alt="C++"/></a>&nbsp;
 <a href="https://github.com/torvalds/linux" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" height="48" alt="Linux"/></a>&nbsp;
-<a href="https://www.youtube.com/@UbuntuOS" title="Canonical Ubuntu YouTube Channel"><img src="https://cdn.simpleicons.org/ubuntu/E95420" height="48" alt="Ubuntu"/></a>&nbsp;
+<a href="https://github.com/ubuntu" title="Ubuntu on GitHub"><img src="https://cdn.simpleicons.org/ubuntu/E95420" height="48" alt="Ubuntu"/></a>&nbsp;
 <a href="https://github.com/bminor/bash" title="Bash"><img src="https://skillicons.dev/icons?i=bash&theme=dark" height="48" alt="Bash"/></a>
 
 <br/>
