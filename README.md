@@ -27,18 +27,18 @@ I enjoy solving problems, experimenting with ideas, and turning concepts into wo
 
 <div align="center">
 
-<a href="https://github.com/python/cpython" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" alt="Python"/></a>&nbsp;&nbsp;
-<a href="https://github.com/gcc-mirror/gcc" title="C / GCC"><img src="https://skillicons.dev/icons?i=c&theme=dark" height="48" alt="C"/></a>&nbsp;&nbsp;
-<a href="https://github.com/llvm/llvm-project" title="C++ / LLVM"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="48" alt="C++"/></a>&nbsp;&nbsp;
-<a href="https://github.com/torvalds/linux" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" height="48" alt="Linux"/></a>&nbsp;&nbsp;
+<a href="https://github.com/python/cpython" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" alt="Python"/></a>&nbsp;
+<a href="https://github.com/gcc-mirror/gcc" title="C / GCC"><img src="https://skillicons.dev/icons?i=c&theme=dark" height="48" alt="C"/></a>&nbsp;
+<a href="https://github.com/llvm/llvm-project" title="C++ / LLVM"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="48" alt="C++"/></a>&nbsp;
+<a href="https://github.com/torvalds/linux" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" height="48" alt="Linux"/></a>&nbsp;
 <a href="https://github.com/bminor/bash" title="Bash"><img src="https://skillicons.dev/icons?i=bash&theme=dark" height="48" alt="Bash"/></a>
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/git/git" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="48" alt="Git"/></a>&nbsp;&nbsp;
-<a href="https://github.com/github/docs" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="48" alt="GitHub"/></a>&nbsp;&nbsp;
-<a href="https://github.com/microsoft/vscode" title="Visual Studio Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="48" alt="Visual Studio Code"/></a>&nbsp;&nbsp;
-<a href="https://github.com/opencv/opencv" title="OpenCV"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" height="48" alt="OpenCV"/></a>&nbsp;&nbsp;
+<a href="https://github.com/git/git" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="48" alt="Git"/></a>&nbsp;
+<a href="https://github.com/github/docs" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="48" alt="GitHub"/></a>&nbsp;
+<a href="https://github.com/microsoft/vscode" title="Visual Studio Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="48" alt="Visual Studio Code"/></a>&nbsp;
+<a href="https://github.com/opencv/opencv" title="OpenCV"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" height="48" alt="OpenCV"/></a>&nbsp;
 <a href="https://github.com/Kitware/CMake" title="CMake"><img src="https://skillicons.dev/icons?i=cmake&theme=dark" height="48" alt="CMake"/></a>
 
 </div>
