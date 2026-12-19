@@ -49,55 +49,40 @@ I'm Matin, a developer interested in building software, exploring artificial int
 
 ## 🚀 Featured Projects
 
-<div align="center">
+\<div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table> \<tr> \<td width="50%" align="center">
 
-<h3>⚽ RCJ Soccer Simulation</h3>
+\<a href="[https://github.com/matinkalanigha-pixel/rcj-soccer-sim](https://github.com/matinkalanigha-pixel/rcj-soccer-sim)">
+\<img width="100%" src="[https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=rcj-soccer-sim&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel\&repo=rcj-soccer-sim\&theme=tokyonight\&hide_border=true)" alt="RCJ Soccer Simulation">
+\</a>
 
-<a href="https://github.com/matinkalanigha-pixel/rcj-soccer-sim">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=rcj-soccer-sim&theme=tokyonight&hide_border=true" alt="RCJ Soccer Simulation">
-</a>
+\</td> \<td width="50%" align="center">
 
-</td>
-<td width="50%" valign="top">
+\<a href="[https://github.com/matinkalanigha-pixel/telegram-group-bot](https://github.com/matinkalanigha-pixel/telegram-group-bot)"> \<img width="100%" src="[https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=telegram-group-bot&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel\&repo=telegram-group-bot\&theme=tokyonight\&hide_border=true)" alt="Telegram Group Bot"> \</a>
 
-<h3>🤖 Telegram Group Bot</h3>
+\</td> \</tr>
 
-<a href="https://github.com/matinkalanigha-pixel/telegram-group-bot">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=telegram-group-bot&theme=tokyonight&hide_border=true" alt="Telegram Group Bot">
-</a>
+\<tr>
+\<td width="50%" align="center">
 
-</td>
-</tr>
+\<a href="[https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES](https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES)">
+\<img width="100%" src="[https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=CRIMSON-ASCII-EYES&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel\&repo=CRIMSON-ASCII-EYES\&theme=tokyonight\&hide_border=true)" alt="CRIMSON ASCII EYES">
+\</a>
 
-<tr>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" align="center">
 
-<h3>👁️ CRIMSON ASCII EYES</h3>
+\<a href="[https://github.com/matinkalanigha-pixel/Spider-Summary-Browser](https://github.com/matinkalanigha-pixel/Spider-Summary-Browser)">
+\<img width="100%" src="[https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=Spider-Summary-Browser&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel\&repo=Spider-Summary-Browser\&theme=tokyonight\&hide_border=true)" alt="Spider Summary Browser">
+\</a>
 
-<a href="https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=CRIMSON-ASCII-EYES&theme=tokyonight&hide_border=true" alt="CRIMSON ASCII EYES">
-</a>
+\</td>
+\</tr>
+\</table>
 
-</td>
-<td width="50%" valign="top">
+\</div>
 
-<h3>🕷️ Spider Summary Browser</h3>
-
-<a href="https://github.com/matinkalanigha-pixel/Spider-Summary-Browser">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=Spider-Summary-Browser&theme=tokyonight&hide_border=true" alt="Spider Summary Browser">
-</a>
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
 
 ## 📊 GitHub Statistics
 
