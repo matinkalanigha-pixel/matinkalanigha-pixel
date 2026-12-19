@@ -2,7 +2,7 @@
 
 <a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/pixel-coding-terminal.svg" width="100%" alt="Animated pixel-art coding terminal"/></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=5200&pause=1700&color=38BDF8&center=true&vCenter=true&width=700&fadeOut=true&fadeOutDelay=900&lines=Python+%7C+C+%7C+C%2B%2B;Linux+%26+Open+Source;Artificial+Intelligence+%26+Machine+Learning;Robotics+%26+Simulation;Creating+%2E+Experimenting+%2E+Improving;Building+Projects+That+Matter" alt="Animated typing introduction"/>
+<img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/matrix-typing.svg" width="100%" alt="Animated Matrix-style terminal introduction"/>
 
 <br/>
 
