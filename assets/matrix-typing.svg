@@ -1,16 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="92" viewBox="0 0 1000 92" role="img" aria-labelledby="t d">
-<title id="t">Matrix-style animated developer introduction</title>
-<desc id="d">Green terminal text cycles through programming languages, Linux and software development with falling code and a blinking cursor.</desc>
-<rect width="1000" height="92" rx="8" fill="#030a06" opacity=".96"/>
-<g font-family="monospace" font-size="12" fill="#24e879" opacity=".55">
- <text x="30" y="-20">0101<tspan x="30" dy="13">1100</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 120" dur="4s" repeatCount="indefinite"/></text>
- <text x="950" y="-35">1<tspan x="950" dy="13">0</tspan><tspan x="950" dy="13">1</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 140" dur="5s" repeatCount="indefinite"/></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100" role="img" aria-labelledby="t d">
+<title id="t">Matrix terminal typing animation</title>
+<desc id="d">A terminal prompt types out programming languages, Linux and a developer motto, with a moving cursor and green digital rain.</desc>
+<defs><clipPath id="line1"><rect x="0" y="0" width="0" height="42"><animate attributeName="width" values="0;500;500;0;0" keyTimes="0;.22;.34;.42;1" dur="15s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="line2"><rect x="0" y="0" width="0" height="42"><animate attributeName="width" values="0;0;520;520;0;0" keyTimes="0;.42;.64;.76;.84;1" dur="15s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="line3"><rect x="0" y="0" width="0" height="42"><animate attributeName="width" values="0;0;0;490;490;0" keyTimes="0;.76;.84;.94;.98;1" dur="15s" repeatCount="indefinite"/></rect></clipPath></defs>
+<rect width="1000" height="100" rx="9" fill="#020805" stroke="#1b8b4b" stroke-width="1.5"/>
+<g font-family="monospace" font-size="12" fill="#26e879" opacity=".55">
+ <text x="25" y="-20">0101<tspan x="25" dy="13">1100</tspan><tspan x="25" dy="13">0011</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 135" dur="4.5s" repeatCount="indefinite"/></text>
+ <text x="970" y="-40">1<tspan x="970" dy="13">0</tspan><tspan x="970" dy="13">1</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 150" dur="5.2s" repeatCount="indefinite"/></text>
 </g>
-<g font-family="monospace" font-size="23" font-weight="600" fill="#74ffad" text-anchor="middle">
- <text x="500" y="54" opacity="0">&gt;_ C  /  C++  /  PYTHON<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.28;.36;1" dur="12s" repeatCount="indefinite"/></text>
- <text x="500" y="54" opacity="0">&gt;_ LINUX  //  OPEN SOURCE<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.36;.44;.62;.70;1" dur="12s" repeatCount="indefinite"/></text>
- <text x="500" y="54" opacity="0">&gt;_ BUILD  //  TEST  //  IMPROVE<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.70;.78;.94;.98;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="34" y="26" font-family="monospace" font-size="12" fill="#48ff91">matin@linux:~$</text>
+<g font-family="monospace" font-size="22" font-weight="600" fill="#b8ffd0">
+ <text x="34" y="66" clip-path="url(#line1)">&gt;_ C  /  C++  /  PYTHON</text>
+ <text x="34" y="66" clip-path="url(#line2)">&gt;_ LINUX  //  OPEN SOURCE</text>
+ <text x="34" y="66" clip-path="url(#line3)">&gt;_ BUILD  //  TEST  //  IMPROVE</text>
 </g>
-<rect x="804" y="34" width="11" height="25" fill="#70ffa8"><animate attributeName="opacity" values="1;0;1" dur=".85s" repeatCount="indefinite"/></rect>
-<path d="M15 8H985M15 84H985" stroke="#176b3b" opacity=".65"/>
+<rect x="34" y="75" width="11" height="3" fill="#64ff9e"><animate attributeName="x" values="34;510;34;540;34;500;34" dur="15s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
+<path d="M18 10H982M18 89H982" stroke="#176b3b" opacity=".6"/>
 </svg>
