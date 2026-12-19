@@ -3,9 +3,9 @@
 <desc id="desc">The terminal types three phrases once in sequence and leaves the final phrase visible.</desc>
 <defs>
  <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#06190d"/><stop offset="1" stop-color="#010603"/></linearGradient>
- <clipPath id="typingReveal1"><rect x="100" y="77" width="0" height="38"><animate attributeName="width" values="0;249;249;0;0" keyTimes="0;0.4;0.8;0.9;1" dur="5s" fill="freeze"/></rect></clipPath>
- <clipPath id="typingReveal2"><rect x="100" y="77" width="0" height="38"><animate attributeName="width" values="0;296;296;0;0" keyTimes="0;0.4;0.8;0.9;1" dur="5s" begin="5s" fill="freeze"/></rect></clipPath>
- <clipPath id="typingReveal3"><rect x="100" y="77" width="0" height="38"><animate attributeName="width" values="0;343;343;343" keyTimes="0;0.4;0.8;1" dur="5s" begin="10s" fill="freeze"/></rect></clipPath>
+ <clipPath id="typingReveal1"><rect x="100" y="77" width="0" height="38"><animate attributeName="width" values="0;255;255;0;0" keyTimes="0;0.4;0.8;0.9;1" dur="5s" fill="freeze"/></rect></clipPath>
+ <clipPath id="typingReveal2"><rect x="100" y="77" width="0" height="38"><animate attributeName="width" values="0;305;305;0;0" keyTimes="0;0.4;0.8;0.9;1" dur="5s" begin="5s" fill="freeze"/></rect></clipPath>
+ <clipPath id="typingReveal3"><rect x="100" y="77" width="0" height="38"><animate attributeName="width" values="0;350;350;350" keyTimes="0;0.4;0.8;1" dur="5s" begin="10s" fill="freeze"/></rect></clipPath>
 </defs>
 <rect x="1" y="1" width="998" height="138" rx="10" fill="url(#panel)" stroke="#1b8b4b" stroke-width="1.5"/>
 <g font-family="monospace" font-size="12" fill="#26e879" opacity=".16">
@@ -20,11 +20,11 @@
 <text x="100" y="105" font-family="monospace" font-size="26" font-weight="600" fill="#c3ffd7" clip-path="url(#typingReveal2)" opacity="0">Linux / Open Source<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.8;0.9;1" dur="5s" begin="5s" fill="freeze"/></text>
 <text x="100" y="105" font-family="monospace" font-size="26" font-weight="600" fill="#c3ffd7" clip-path="url(#typingReveal3)" opacity="0">Build / Test / Improve<animate attributeName="opacity" values="0;1;1;1" keyTimes="0;0.02;0.8;1" dur="5s" begin="10s" fill="freeze"/></text>
 <rect x="100" y="81" width="12" height="32" rx="1" fill="#70ff9f">
- <animate attributeName="x" values="100;349;349;100" keyTimes="0;0.4;0.8;1" dur="5s" fill="freeze"/>
+ <animate attributeName="x" values="100;355;355;100" keyTimes="0;0.4;0.8;1" dur="5s" fill="freeze"/>
  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.4;0.8;1" dur="5s" fill="freeze"/>
- <animate attributeName="x" values="100;396;396;100" keyTimes="0;0.4;0.8;1" dur="5s" begin="5s" fill="freeze"/>
+ <animate attributeName="x" values="100;405;405;100" keyTimes="0;0.4;0.8;1" dur="5s" begin="5s" fill="freeze"/>
  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.4;0.8;1" dur="5s" begin="5s" fill="freeze"/>
- <animate attributeName="x" values="100;443;443" keyTimes="0;0.4;1" dur="5s" begin="10s" fill="freeze"/>
+ <animate attributeName="x" values="100;450;450" keyTimes="0;0.4;1" dur="5s" begin="10s" fill="freeze"/>
  <animate attributeName="opacity" values="1;1" keyTimes="0;1" dur="5s" begin="10s" fill="freeze"/>
 </rect>
 </svg>
