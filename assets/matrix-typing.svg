@@ -1,26 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100" role="img" aria-labelledby="t d">
-<title id="t">Matrix terminal with synchronized typing cursor</title>
-<desc id="d">A green terminal cursor types C, C++, Python, Linux and coding phrases character by character, with Matrix digital rain.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112" role="img" aria-labelledby="title desc">
+<title id="title">Matrix terminal typing animation</title>
+<desc id="desc">A terminal prompt types three short lines character by character: C, C plus plus and Python; Linux and open source; build, test and improve. A green block cursor follows every character while Matrix code falls in the background.</desc>
 <defs>
- <clipPath id="reveal1"><rect x="0" y="0" width="0" height="38"><animate attributeName="width" values="0;380;380;0;0" keyTimes="0;.20;.31;.40;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
- <clipPath id="reveal2"><rect x="0" y="0" width="0" height="38"><animate attributeName="width" values="0;0;430;430;0;0" keyTimes="0;.40;.60;.71;.80;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
- <clipPath id="reveal3"><rect x="0" y="0" width="0" height="38"><animate attributeName="width" values="0;0;0;455;455;0" keyTimes="0;.71;.80;.92;.98;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#06190d"/><stop offset="1" stop-color="#010603"/></linearGradient>
+ <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1000" height="100" rx="9" fill="#020805" stroke="#1b8b4b" stroke-width="1.5"/>
-<g font-family="monospace" font-size="12" fill="#26e879" opacity=".55">
- <text x="25" y="-20">0101<tspan x="25" dy="13">1100</tspan><tspan x="25" dy="13">0011</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 135" dur="4.5s" repeatCount="indefinite"/></text>
- <text x="970" y="-40">1<tspan x="970" dy="13">0</tspan><tspan x="970" dy="13">1</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 150" dur="5.2s" repeatCount="indefinite"/></text>
+<rect x="1" y="1" width="998" height="110" rx="10" fill="url(#panel)" stroke="#1b8b4b" stroke-width="1.5"/>
+<g font-family="monospace" font-size="12" fill="#26e879" opacity=".38">
+ <text x="22" y="-22">0101<tspan x="22" dy="13">1100</tspan><tspan x="22" dy="13">0011</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 150" dur="5s" repeatCount="indefinite"/></text>
+ <text x="950" y="-50">1<tspan x="950" dy="13">0</tspan><tspan x="950" dy="13">1</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 165" dur="6s" repeatCount="indefinite"/></text>
+ <text x="790" y="-65">101<tspan x="790" dy="13">010</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 170" dur="7s" repeatCount="indefinite"/></text>
 </g>
-<text x="34" y="27" font-family="monospace" font-size="12" fill="#48ff91">matin@linux:~$</text>
-<g font-family="monospace" font-size="23" font-weight="600" fill="#b8ffd0">
- <text x="34" y="67" clip-path="url(#reveal1)">&gt;_ C  /  C++  /  PYTHON</text>
- <text x="34" y="67" clip-path="url(#reveal2)">&gt;_ LINUX  //  OPEN SOURCE</text>
- <text x="34" y="67" clip-path="url(#reveal3)">&gt;_ BUILD  //  TEST  //  IMPROVE</text>
+<text x="34" y="28" font-family="monospace" font-size="13" fill="#55ff9a">matin@linux:~$</text>
+<g font-family="monospace" font-size="22" font-weight="600" fill="#c3ffd7">
+ <text x="34" y="68"><tspan fill="#62ff9e">&gt;_ </tspan><tspan>C / C++ / Python</tspan>
+  <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.02;.20;.34;.39;1" dur="18s" repeatCount="indefinite"/>
+ </text>
+ <text x="34" y="68"><tspan fill="#62ff9e">&gt;_ </tspan><tspan>Linux / Open Source</tspan>
+  <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;.39;.42;.60;.74;.79;1" dur="18s" repeatCount="indefinite"/>
+ </text>
+ <text x="34" y="68"><tspan fill="#62ff9e">&gt;_ </tspan><tspan>Build / Test / Improve</tspan>
+  <animate attributeName="opacity" values="0;0;0;0;1;1;0;0" keyTimes="0;.79;.82;.82;.82;.94;.99;1" dur="18s" repeatCount="indefinite"/>
+ </text>
 </g>
-<!-- cursor tracks the end of each line as the clipping mask reveals characters -->
-<rect x="34" y="47" width="12" height="25" rx="1" fill="#65ff9d" filter="url(#glow)">
- <animate attributeName="x" values="34;414;414;34;34;34;464;464;34;34;34;489;489;34" keyTimes="0;.20;.31;.40;.40;.40;.60;.71;.80;.80;.80;.92;.98;1" dur="16s" repeatCount="indefinite"/>
- <animate attributeName="opacity" values="1;1;0;0;0;1;1;0;0;0;1;1;0;0" keyTimes="0;.20;.31;.40;.40;.40;.60;.71;.80;.80;.80;.92;.98;1" dur="16s" repeatCount="indefinite"/>
+<!-- character-by-character cursor, with one continuous position animation per phrase -->
+<rect x="34" y="49" width="12" height="24" rx="1" fill="#70ff9f" filter="url(#softGlow)">
+ <animate attributeName="x" values="34;414;414;34;34;34;430;430;34;34;34;452;452;34" keyTimes="0;.20;.34;.39;.39;.42;.60;.74;.79;.82;.82;.94;.99;1" dur="18s" repeatCount="indefinite"/>
+ <animate attributeName="opacity" values="1;1;0;0;0;1;1;0;0;0;1;1;0;0" keyTimes="0;.20;.34;.39;.39;.42;.60;.74;.79;.82;.82;.94;.99;1" dur="18s" repeatCount="indefinite"/>
 </rect>
-<path d="M18 10H982M18 89H982" stroke="#176b3b" opacity=".6"/>
+<path d="M18 10H982M18 101H982" stroke="#176b3b" opacity=".6"/>
 </svg>
