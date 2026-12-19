@@ -6,9 +6,9 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/BUILDING-AI%20%7C%20ROBOTICS%20%7C%20SOFTWARE-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Building in AI, robotics and software badge"/>
-<img src="https://img.shields.io/badge/PLATFORM-LINUX-0F172A?style=for-the-badge&logo=linux&logoColor=white" alt="Linux badge"/>
-<img src="https://img.shields.io/badge/LANGUAGES-PYTHON%20%7C%20C%20%7C%20C++-1D4ED8?style=for-the-badge" alt="Languages badge"/>
+<img src="https://img.shields.io/badge/FOCUS-AI%20%7C%20ROBOTICS%20%7C%20SOFTWARE-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Focus areas badge"/>
+<img src="https://img.shields.io/badge/PLATFORM-LINUX-2563EB?style=for-the-badge&logo=linux&logoColor=white" alt="Linux development environment badge"/>
+<img src="https://img.shields.io/badge/CODE-PYTHON%20%7C%20C%20%7C%20C++-0EA5E9?style=for-the-badge&logoColor=white" alt="Programming languages badge"/>
 
 </div>
 
@@ -16,9 +16,9 @@
 
 ## 👨‍💻 About Me
 
-Hi! I'm Matin, a programmer with a strong interest in software development and technology.
+Hi! I'm Matin, a programmer working with **C, C++, and Python**.
 
-I have experience working with **C, C++, and Python**, and I use **Linux** as my primary development environment.
+I use **Linux** as my development environment and have hands-on experience working with it.
 
 I'm always exploring new technologies, improving my programming skills, and learning how things work under the hood.
 
@@ -119,6 +119,6 @@ I enjoy solving problems, experimenting with ideas, and turning concepts into wo
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:0F172A,100:020617&height=160&section=footer&text=THANKS%20FOR%20VISITING&fontSize=26&fontColor=FFFFFF&fontAlignY=70&animation=twinkling" width="100%" alt="Profile footer"/>
+<img src="https://capsule-render.vercel.app/api?type=pulse&color=0:0EA5E9,35:2563EB,70:1D4ED8,100:020617&height=190&section=footer&text=THANKS%20FOR%20VISITING&fontSize=28&fontColor=FFFFFF&fontAlignY=48&desc=KEEP%20LEARNING%20%7C%20KEEP%20BUILDING&descAlignY=68&descSize=14&animation=blinking" width="100%" alt="Profile footer"/>
 
 </div>
