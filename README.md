@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:0F172A,100:2563EB&height=230&section=header&text=MATIN&fontSize=72&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%7C%20Robotics&descAlignY=60&animation=fadeIn" width="100%" alt="Matin profile header"/>
+<a href="https://github.com/matinkalanigha-pixel" title="Open Matin's GitHub profile"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:1D4ED8,100:0EA5E9&height=235&section=header&text=MATIN&fontSize=74&fontColor=FFFFFF&fontAlignY=36&desc=VISION%20%2F%2F%20SOFTWARE%20DEVELOPER%20%2F%2F%20AI%20%2F%2F%20ROBOTICS&descAlignY=60&descSize=15&animation=fadeIn" width="100%" alt="Matin profile header - Vision, software development, AI and robotics"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=5200&pause=1700&color=38BDF8&center=true&vCenter=true&width=700&fadeOut=true&fadeOutDelay=900&lines=Python+%7C+C+%7C+C%2B%2B;Linux+%26+Open+Source;Artificial+Intelligence+%26+Machine+Learning;Robotics+%26+Simulation;Creating+%2E+Experimenting+%2E+Improving;Building+Projects+That+Matter" alt="Animated typing introduction"/>
 
@@ -86,49 +86,63 @@ I enjoy solving problems, experimenting with ideas, and turning concepts into wo
 
 ---
 
-## 📊 GitHub Statistics
+## [📊 GitHub Statistics](https://github.com/matinkalanigha-pixel?tab=overview)
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=matinkalanigha-pixel&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matinkalanigha-pixel&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-
-</div>
-
----
-
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=matinkalanigha-pixel&theme=tokyonight&hide_border=true" width="75%" alt="GitHub contribution streak"/>
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<a href="https://github.com/matinkalanigha-pixel">
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=matinkalanigha-pixel&theme=tokyo-night&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity Graph"/>
+<a href="https://github.com/matinkalanigha-pixel?tab=overview" title="Open GitHub profile overview">
+<img height="190" src="https://github-readme-stats.vercel.app/api?username=matinkalanigha-pixel&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&custom_title=GitHub%20Overview" alt="GitHub overview statistics"/>
+</a>
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse all repositories">
+<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matinkalanigha-pixel&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&card_width=380" alt="Most used programming languages"/>
 </a>
 
+<br/>
+
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories">BROWSE REPOSITORIES ↗</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://github.com/matinkalanigha-pixel?tab=overview">VIEW PROFILE OVERVIEW ↗</a>
+
 </div>
 
 ---
 
-## 👁️ Profile Views
+## [🔥 Contribution Streak](https://github.com/matinkalanigha-pixel?tab=overview)
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=matinkalanigha-pixel&label=VISITORS&labelColor=0B1220&color=0EA5E9&style=flat-square" alt="Profile visitors"/>
+<a href="https://github.com/matinkalanigha-pixel?tab=overview" title="Open contribution activity on GitHub">
+<img src="https://streak-stats.demolab.com?user=matinkalanigha-pixel&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=2563EB&currStreakLabel=58A6FF" width="82%" alt="GitHub contribution streak - click to view profile"/>
+</a>
+
+<a href="https://github.com/matinkalanigha-pixel?tab=overview">VIEW CONTRIBUTION ACTIVITY ↗</a>
+
+</div>
+
+---
+
+## [📈 Contribution Graph](https://github.com/matinkalanigha-pixel?tab=overview)
+
+<div align="center">
+
+<a href="https://github.com/matinkalanigha-pixel?tab=overview" title="Open GitHub contribution calendar">
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=matinkalanigha-pixel&theme=tokyo-night&area=true&hide_border=true&custom_title=Contribution%20Activity&color=58A6FF&line=2563EB&point=0EA5E9" width="100%" alt="GitHub contribution activity graph - click to view profile"/>
+</a>
+
+<a href="https://github.com/matinkalanigha-pixel?tab=overview">OPEN CONTRIBUTION CALENDAR ↗</a>
 
 </div>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=checkered&color=0:020617,35:064E3B,70:0F766E,100:020617&height=180&section=footer&text=0101%20%2F%2F%20THANKS%20FOR%20VISITING%20%2F%2F%201010&fontSize=22&fontColor=E6FFF5&fontAlignY=43&desc=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20CODE%20%7C%20CREATE%20%7C%20REPEAT&descAlignY=68&descSize=14&animation=twinkling" width="100%" alt="Pixel matrix themed animated profile footer"/>
+<a href="https://github.com/matinkalanigha-pixel" title="Return to Matin's GitHub profile"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,45:1D4ED8,100:020617&height=190&section=footer&text=VISION%20%2F%2F%20THANKS%20FOR%20VISITING&fontSize=25&fontColor=FFFFFF&fontAlignY=43&desc=KEEP%20LEARNING%20%7C%20KEEP%20BUILDING&descAlignY=67&descSize=14&animation=twinkling" width="100%" alt="Animated blue vision footer - click to open GitHub profile"/></a>
+
+<br/>
+
+<a href="https://github.com/matinkalanigha-pixel">GITHUB PROFILE ↗</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories">EXPLORE PROJECTS ↗</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://github.com/matinkalanigha-pixel?tab=overview">CONTRIBUTIONS ↗</a>
 
 </div>
