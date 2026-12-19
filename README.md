@@ -6,9 +6,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-AI%20%7C%20ROBOTICS%20%7C%20SOFTWARE-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Focus areas badge"/>
-<img src="https://img.shields.io/badge/PLATFORM-LINUX-2563EB?style=for-the-badge&logo=linux&logoColor=white" alt="Linux development environment badge"/>
-<img src="https://img.shields.io/badge/CODE-PYTHON%20%7C%20C%20%7C%20C++-0EA5E9?style=for-the-badge&logoColor=white" alt="Programming languages badge"/>
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Explore projects and technologies"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/matrix-status.svg" width="100%" alt="Animated Matrix-style focus, Linux platform and programming languages panels"/></a>
 
 </div>
 
@@ -135,7 +133,7 @@ I enjoy solving problems, experimenting with ideas, and turning concepts into wo
 
 <div align="center">
 
-<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/pixel-coding-terminal.svg" width="100%" alt="Animated pixel-art coding terminal"/></a>
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/pixel-coder-footer.svg" width="100%" alt="Animated pixel-art developer coding at a desk"/></a>
 
 <br/>
 
