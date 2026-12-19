@@ -1,41 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
-<title id="title">Matin - Pixel coding terminal</title>
-<desc id="desc">A dark pixel-art terminal with green Matrix rain, a developer typing code, and a blinking cursor.</desc>
+<title id="title">Matin — Matrix coding workstation</title>
+<desc id="desc">A pixel-art Linux coding workstation with a monitor, a clearly visible mechanical keyboard, green Matrix code rain and a blinking terminal cursor.</desc>
 <defs>
-  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07110c"/><stop offset="1" stop-color="#020604"/></linearGradient>
-  <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#0b1c13"/><stop offset="1" stop-color="#06100b"/></linearGradient>
-  <pattern id="pixels" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 7.5H8" stroke="#123b25" stroke-width=".5" opacity=".35"/></pattern>
-  <filter id="glow"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07130c"/><stop offset="1" stop-color="#010503"/></linearGradient>
+ <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#092416"/><stop offset="1" stop-color="#020a05"/></linearGradient>
+ <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 7.5H8" stroke="#1b6037" stroke-width=".6" opacity=".28"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1200" height="280" rx="18" fill="url(#bg)"/>
-<rect width="1200" height="280" rx="18" fill="url(#pixels)"/>
-<g font-family="monospace" font-size="15" fill="#2cff83" opacity=".7">
-  <g>
-    <text x="42" y="-20">0101<tspan x="42" dy="18">1100</tspan><tspan x="42" dy="18">0011</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 310" dur="6s" repeatCount="indefinite"/></text>
-    <text x="190" y="-100">1<tspan x="190" dy="18">0</tspan><tspan x="190" dy="18">1</tspan><tspan x="190" dy="18">0</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 390" dur="8s" repeatCount="indefinite"/></text>
-    <text x="1080" y="-70">101<tspan x="1080" dy="18">010</tspan><tspan x="1080" dy="18">111</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 350" dur="7s" repeatCount="indefinite"/></text>
-    <text x="1150" y="-160">0<tspan x="1150" dy="18">1</tspan><tspan x="1150" dy="18">0</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 440" dur="9s" repeatCount="indefinite"/></text>
-  </g>
+<rect width="1200" height="280" rx="18" fill="url(#bg)"/><rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+<g font-family="monospace" font-size="14" fill="#35ff89" opacity=".55">
+ <text x="50" y="-40">0101<tspan x="50" dy="17">1100</tspan><tspan x="50" dy="17">0011</tspan><tspan x="50" dy="17">1010</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 340" dur="6s" repeatCount="indefinite"/></text>
+ <text x="180" y="-120">1<tspan x="180" dy="17">0</tspan><tspan x="180" dy="17">1</tspan><tspan x="180" dy="17">0</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 400" dur="8s" repeatCount="indefinite"/></text>
+ <text x="1030" y="-90">101<tspan x="1030" dy="17">010</tspan><tspan x="1030" dy="17">111</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 370" dur="7s" repeatCount="indefinite"/></text>
+ <text x="1140" y="-150">0<tspan x="1140" dy="17">1</tspan><tspan x="1140" dy="17">0</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 440" dur="9s" repeatCount="indefinite"/></text>
 </g>
-<rect x="250" y="25" width="700" height="230" rx="12" fill="#020805" stroke="#1f9d59" stroke-width="2"/>
-<path d="M250 58H950" stroke="#1f9d59" opacity=".8"/>
-<rect x="251" y="26" width="698" height="32" rx="10" fill="#10251a"/>
-<circle cx="273" cy="42" r="5" fill="#ff5f57"/><circle cx="293" cy="42" r="5" fill="#febc2e"/><circle cx="313" cy="42" r="5" fill="#28c840"/>
-<text x="600" y="47" text-anchor="middle" font-family="monospace" font-size="12" fill="#a5d6b6">matin@linux: ~/projects</text>
+<!-- terminal window -->
+<rect x="255" y="22" width="690" height="184" rx="10" fill="#020805" stroke="#24c96b" stroke-width="2"/>
+<path d="M255 54H945" stroke="#1b9c50"/><rect x="256" y="23" width="688" height="31" rx="9" fill="#10271a"/>
+<circle cx="276" cy="38" r="5" fill="#ff6058"/><circle cx="295" cy="38" r="5" fill="#ffc145"/><circle cx="314" cy="38" r="5" fill="#39d66f"/>
+<text x="600" y="43" text-anchor="middle" font-family="monospace" font-size="12" fill="#a8e8bd">matin@linux: ~/workspace</text>
 <g font-family="monospace" font-size="17">
-  <text x="278" y="91" fill="#50fa7b">$ whoami</text>
-  <text x="390" y="91" fill="#d7ffe5">matin</text>
-  <text x="278" y="122" fill="#50fa7b">$ cat developer.py</text>
-  <text x="278" y="153" fill="#8be9fd">class <tspan fill="#f1fa8c">Developer</tspan>:</text>
-  <text x="305" y="181" fill="#f8f8f2">skills = [<tspan fill="#f1fa8c">"C"</tspan>, <tspan fill="#f1fa8c">"C++"</tspan>, <tspan fill="#f1fa8c">"Python"</tspan>]</text>
-  <text x="305" y="209" fill="#f8f8f2">platform = <tspan fill="#f1fa8c">"Linux"</tspan></text>
-  <rect x="305" y="222" width="10" height="19" fill="#50fa7b"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+ <text x="282" y="86" fill="#4dff91">$ ./start_coding.sh</text>
+ <text x="282" y="116" fill="#b8ffd0">Initializing workspace...</text>
+ <text x="282" y="146" fill="#8ce9ff">Languages: <tspan fill="#d9ff8c">C  C++  Python</tspan></text>
+ <text x="282" y="176" fill="#8ce9ff">Platform: <tspan fill="#d9ff8c">Linux</tspan></text>
+ <rect x="282" y="185" width="10" height="15" fill="#54ff96"><animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/></rect>
 </g>
-<g transform="translate(870 135)" filter="url(#glow)">
-  <rect x="-37" y="-44" width="74" height="58" rx="8" fill="#0b2417" stroke="#37e879" stroke-width="2"/>
-  <path d="M-26 -24L-9 -9L-26 6M-2 7H23" fill="none" stroke="#8dffb5" stroke-width="5" stroke-linecap="square"/>
-  <path d="M-48 25H48L61 38H-61Z" fill="#15532f" stroke="#37e879" stroke-width="2"/>
-  <path d="M-15 39V53M15 39V53" stroke="#37e879" stroke-width="3"/>
+<!-- monitor stand -->
+<path d="M560 206H640L656 222H544Z" fill="#174d2b" stroke="#32d978" stroke-width="2"/>
+<path d="M525 223H675L691 232H509Z" fill="#0d321c" stroke="#32d978" stroke-width="2"/>
+<!-- desk and full keyboard -->
+<path d="M220 235H980L1015 260H185Z" fill="#0b2918" stroke="#28b866" stroke-width="2"/>
+<g transform="translate(420 225)" stroke="#58ed91" stroke-width="1">
+ <path d="M0 0H360L390 31H-30Z" fill="#07130c"/>
+ <g fill="#17482a">
+  <path d="M10 4h27v7H10zM43 4h27v7H43zM76 4h27v7H76zM109 4h27v7H109zM142 4h27v7H142zM175 4h27v7H175zM208 4h27v7H208zM241 4h27v7H241zM274 4h27v7H274zM307 4h27v7H307z"/>
+  <path d="M4 14h30v7H4zM40 14h30v7H40zM76 14h30v7H76zM112 14h30v7H112zM148 14h30v7H148zM184 14h30v7H184zM220 14h30v7H220zM256 14h30v7H256zM292 14h30v7H292z"/>
+  <path d="M-2 24h45v5H-2zM49 24h180v5H49zM235 24h45v5H235zM286 24h45v5H286z"/>
+ </g>
+ <g fill="#b7ffd0" font-family="monospace" font-size="5" stroke="none"><text x="18" y="10">Q</text><text x="51" y="10">W</text><text x="84" y="10">E</text><text x="117" y="10">R</text><text x="150" y="10">T</text><text x="183" y="10">Y</text><text x="216" y="10">U</text><text x="249" y="10">I</text><text x="282" y="10">O</text><text x="315" y="10">P</text><text x="14" y="20">A</text><text x="50" y="20">S</text><text x="86" y="20">D</text><text x="122" y="20">F</text><text x="158" y="20">G</text><text x="194" y="20">H</text><text x="230" y="20">J</text><text x="266" y="20">K</text><text x="302" y="20">L</text><text x="126" y="29">SPACE</text></g>
 </g>
-<text x="600" y="274" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="3" fill="#4bdc85">VISION // CODE // CREATE // REPEAT</text>
+<text x="600" y="274" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="4" fill="#62ff9e" filter="url(#glow)">VISION // CODE // CREATE // REPEAT</text>
 </svg>
