@@ -133,7 +133,7 @@ I enjoy solving problems, experimenting with ideas, and turning concepts into wo
 
 <div align="center">
 
-<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/pixel-coder-footer.svg" width="100%" alt="Animated pixel-art developer coding at a desk"/></a>
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/pixel-coder-footer.svg" width="100%" alt="Single Matrix-style monitor displaying a thank-you message"/></a>
 
 <br/>
 
