@@ -1,65 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Matin — Developer coding at his workstation</title>
-<desc id="desc">A pixel-art developer seen from behind, sitting in a chair and actively typing on a keyboard while looking at a code editor. The hoodie has Thanks for visiting written across the back.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">Matrix workstation — Thanks for visiting</title>
+<desc id="desc">A clean pixel-art computer monitor showing a glowing Thanks for visiting message, with a clearly visible mechanical keyboard and subtle Matrix code rain.</desc>
 <defs>
  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07150c"/><stop offset="1" stop-color="#010503"/></linearGradient>
- <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" fill="none" stroke="#1d6339" stroke-width=".5" opacity=".24"/></pattern>
- <filter id="glow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#092719"/><stop offset="1" stop-color="#020805"/></linearGradient>
+ <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 7.5H8" stroke="#1b6037" stroke-width=".6" opacity=".25"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
-<g fill="#35ff89" opacity=".5" font-family="monospace" font-size="13"><text x="42" y="34">01001010 01100001 01110110</text><text x="900" y="34">while (learning) { build(); }</text><text x="45" y="270">sudo make progress</text><text x="980" y="270">return 0;</text></g>
+<rect width="1200" height="280" rx="18" fill="url(#bg)"/><rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+<g font-family="monospace" font-size="13" fill="#35ff89" opacity=".5">
+ <text x="60" y="-25">0101<tspan x="60" dy="15">1100</tspan><tspan x="60" dy="15">0011</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 330" dur="6s" repeatCount="indefinite"/></text>
+ <text x="1120" y="-80">1<tspan x="1120" dy="15">0</tspan><tspan x="1120" dy="15">1</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 390" dur="7s" repeatCount="indefinite"/></text>
+ <text x="180" y="-100">1010<tspan x="180" dy="15">0110</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 410" dur="8s" repeatCount="indefinite"/></text>
+ <text x="1010" y="-40">0011<tspan x="1010" dy="15">1100</tspan><animateTransform attributeName="transform" type="translate" values="0 0;0 350" dur="5.5s" repeatCount="indefinite"/></text>
+</g>
 <!-- monitor -->
-<rect x="665" y="22" width="390" height="164" rx="9" fill="#020805" stroke="#37e879" stroke-width="3"/>
-<rect x="677" y="34" width="366" height="140" fill="#071b10"/>
-<rect x="677" y="34" width="366" height="22" fill="#10271a"/>
-<circle cx="691" cy="45" r="4" fill="#ff6058"/><circle cx="705" cy="45" r="4" fill="#ffc145"/><circle cx="719" cy="45" r="4" fill="#39d66f"/>
-<text x="860" y="49" text-anchor="middle" font-family="monospace" font-size="10" fill="#b9f8ce">main.cpp — Visual Studio Code</text>
-<g font-family="monospace" font-size="13">
- <text x="692" y="78" fill="#8be9fd">#include <tspan fill="#f1fa8c">&lt;iostream&gt;</tspan></text>
- <text x="692" y="101" fill="#ff79c6">int <tspan fill="#50fa7b">main</tspan>() {</text>
- <text x="714" y="124" fill="#f8f8f2">std::cout &lt;&lt; <tspan fill="#f1fa8c">"Hello, world!"</tspan>;</text>
- <text x="714" y="147" fill="#f8f8f2">return <tspan fill="#bd93f9">0</tspan>;</text>
- <text x="692" y="168" fill="#ff79c6">}</text>
-</g>
-<rect x="692" y="170" width="7" height="2" fill="#64ff9e"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
-<path d="M830 186H900L915 203H815Z" fill="#176238" stroke="#39e879" stroke-width="2"/>
-<!-- desk top -->
-<path d="M175 214H1090L1120 241H150Z" fill="#0d321c" stroke="#39d978" stroke-width="2"/>
-<!-- keyboard centered in front of coder, visible keycaps -->
-<g transform="translate(645 207)" stroke="#58ed91" stroke-width="1">
- <path d="M0 0H310L333 30H-22Z" fill="#06110a"/>
+<rect x="310" y="20" width="580" height="180" rx="12" fill="#020805" stroke="#35df79" stroke-width="3"/>
+<rect x="322" y="32" width="556" height="156" rx="5" fill="url(#screen)"/>
+<rect x="322" y="32" width="556" height="156" rx="5" fill="url(#grid)"/>
+<rect x="322" y="32" width="556" height="26" rx="5" fill="#10271a"/>
+<circle cx="340" cy="45" r="5" fill="#ff6058"/><circle cx="358" cy="45" r="5" fill="#ffc145"/><circle cx="376" cy="45" r="5" fill="#39d66f"/>
+<text x="600" y="49" text-anchor="middle" font-family="monospace" font-size="11" fill="#b9f8ce">matin@linux: ~/workspace — terminal</text>
+<text x="600" y="91" text-anchor="middle" font-family="monospace" font-size="13" fill="#52ff98">matin@linux:~$ echo " "</text>
+<text x="600" y="133" text-anchor="middle" font-family="monospace" font-size="29" font-weight="bold" letter-spacing="2" fill="#baffd2" filter="url(#glow)">THANKS FOR VISITING</text>
+<rect x="846" y="113" width="10" height="24" fill="#62ff9e"><animate attributeName="opacity" values="1;0;1" dur=".85s" repeatCount="indefinite"/></rect>
+<text x="600" y="164" text-anchor="middle" font-family="monospace" font-size="12" fill="#54d989">KEEP LEARNING  //  KEEP BUILDING</text>
+<!-- monitor stand -->
+<path d="M560 200H640L654 222H546Z" fill="#14502b" stroke="#39e879" stroke-width="2"/>
+<path d="M510 220H690L705 230H495Z" fill="#0b321b" stroke="#39e879" stroke-width="2"/>
+<!-- desk -->
+<path d="M205 232H995L1020 255H180Z" fill="#0b2918" stroke="#28b866" stroke-width="2"/>
+<!-- keyboard with visible individual keys -->
+<g transform="translate(400 228)" stroke="#5be995" stroke-width="1">
+ <path d="M0 0H400L420 34H-20Z" fill="#030a06"/>
  <g fill="#17482a">
-  <path d="M8 4h22v7H8zM35 4h22v7H35zM62 4h22v7H62zM89 4h22v7H89zM116 4h22v7H116zM143 4h22v7H143zM170 4h22v7H170zM197 4h22v7H197zM224 4h22v7H224zM251 4h22v7H251zM278 4h22v7H278z"/>
-  <path d="M4 14h27v7H4zM36 14h27v7H36zM68 14h27v7H68zM100 14h27v7H100zM132 14h27v7H132zM164 14h27v7H164zM196 14h27v7H196zM228 14h27v7H228zM260 14h27v7H260z"/>
-  <path d="M53 24h185v4H53z"/>
+  <rect x="8" y="4" width="24" height="8" rx="2"/><rect x="37" y="4" width="24" height="8" rx="2"/><rect x="66" y="4" width="24" height="8" rx="2"/><rect x="95" y="4" width="24" height="8" rx="2"/><rect x="124" y="4" width="24" height="8" rx="2"/><rect x="153" y="4" width="24" height="8" rx="2"/><rect x="182" y="4" width="24" height="8" rx="2"/><rect x="211" y="4" width="24" height="8" rx="2"/><rect x="240" y="4" width="24" height="8" rx="2"/><rect x="269" y="4" width="24" height="8" rx="2"/><rect x="298" y="4" width="24" height="8" rx="2"/><rect x="327" y="4" width="24" height="8" rx="2"/><rect x="356" y="4" width="24" height="8" rx="2"/>
+  <rect x="12" y="15" width="29" height="8" rx="2"/><rect x="46" y="15" width="29" height="8" rx="2"/><rect x="80" y="15" width="29" height="8" rx="2"/><rect x="114" y="15" width="29" height="8" rx="2"/><rect x="148" y="15" width="29" height="8" rx="2"/><rect x="182" y="15" width="29" height="8" rx="2"/><rect x="216" y="15" width="29" height="8" rx="2"/><rect x="250" y="15" width="29" height="8" rx="2"/><rect x="284" y="15" width="29" height="8" rx="2"/><rect x="318" y="15" width="29" height="8" rx="2"/><rect x="352" y="15" width="29" height="8" rx="2"/>
+  <rect x="18" y="26" width="48" height="6" rx="2"/><rect x="72" y="26" width="250" height="6" rx="2"/><rect x="328" y="26" width="65" height="6" rx="2"/>
  </g>
- <g fill="#d1ffe1" font-family="monospace" font-size="5" stroke="none" text-anchor="middle"><text x="19" y="9">Q</text><text x="46" y="9">W</text><text x="73" y="9">E</text><text x="100" y="9">R</text><text x="127" y="9">T</text><text x="154" y="9">Y</text><text x="181" y="9">U</text><text x="208" y="9">I</text><text x="235" y="9">O</text><text x="262" y="9">P</text><text x="17" y="19">A</text><text x="49" y="19">S</text><text x="81" y="19">D</text><text x="113" y="19">F</text><text x="145" y="19">G</text><text x="177" y="19">H</text><text x="209" y="19">J</text><text x="241" y="19">K</text></g>
+ <g fill="#d1ffe1" font-family="monospace" font-size="6" stroke="none" text-anchor="middle">
+  <text x="20" y="10">1</text><text x="49" y="10">2</text><text x="78" y="10">3</text><text x="107" y="10">4</text><text x="136" y="10">5</text><text x="165" y="10">6</text><text x="194" y="10">7</text><text x="223" y="10">8</text><text x="252" y="10">9</text><text x="281" y="10">0</text><text x="310" y="10">-</text><text x="339" y="10">=</text><text x="368" y="10">⌫</text>
+  <text x="26" y="21">TAB</text><text x="60" y="21">Q</text><text x="94" y="21">W</text><text x="128" y="21">E</text><text x="162" y="21">R</text><text x="196" y="21">T</text><text x="230" y="21">Y</text><text x="264" y="21">U</text><text x="298" y="21">I</text><text x="332" y="21">O</text><text x="366" y="21">P</text>
+  <text x="197" y="31">SPACE</text>
+ </g>
 </g>
-<!-- chair behind seated developer -->
-<path d="M365 122Q365 98 390 98H590Q615 98 615 122V249H365Z" fill="#071c10" stroke="#1e8749" stroke-width="3"/>
-<path d="M450 248V281M530 248V281" stroke="#176238" stroke-width="12"/>
-<!-- coder, back view -->
-<g shape-rendering="crispEdges">
- <!-- head and hair seen from behind -->
- <path d="M438 45H542V60H557V112H542V126H438V112H423V60H438Z" fill="#17251b" stroke="#4ba96a" stroke-width="2"/>
- <path d="M438 45H542V61H438Z" fill="#25372b"/><path d="M423 61H438V111H423ZM542 61H557V111H542Z" fill="#101b14"/>
- <!-- hoodie torso -->
- <path d="M405 128H438V115H542V128H575V226H405Z" fill="#0b4928" stroke="#39df79" stroke-width="3"/>
- <path d="M438 115Q490 145 542 115V143H438Z" fill="#126137"/>
- <path d="M490 140V225" stroke="#4be989" stroke-width="2" opacity=".65"/>
- <!-- clear back print -->
- <rect x="428" y="157" width="124" height="42" rx="3" fill="#062313" stroke="#7affaa" stroke-width="1.5"/>
- <text x="490" y="174" text-anchor="middle" font-family="monospace" font-size="11" font-weight="bold" fill="#d2ffe1">THANKS FOR</text>
- <text x="490" y="189" text-anchor="middle" font-family="monospace" font-size="11" font-weight="bold" fill="#d2ffe1">VISITING!</text>
- <!-- shoulders and bent arms reaching toward keyboard -->
- <path d="M405 135L375 151L365 189L390 199L422 170Z" fill="#0b4928" stroke="#39df79" stroke-width="2"/>
- <path d="M575 135L605 151L615 189L590 199L558 170Z" fill="#0b4928" stroke="#39df79" stroke-width="2"/>
- <path d="M375 184L410 198L438 213L425 226L390 211L360 199Z" fill="#0b4928" stroke="#39df79" stroke-width="2"/>
- <path d="M605 184L570 198L542 213L555 226L590 211L620 199Z" fill="#0b4928" stroke="#39df79" stroke-width="2"/>
- <!-- hands resting over home row, tiny typing motion -->
- <rect x="421" y="211" width="29" height="10" rx="3" fill="#c18b62"><animate attributeName="y" values="211;207;211" dur=".34s" repeatCount="indefinite"/></rect>
- <rect x="530" y="211" width="29" height="10" rx="3" fill="#c18b62"><animate attributeName="y" values="207;211;207" dur=".34s" repeatCount="indefinite"/></rect>
-</g>
-<path d="M150 241H1120L1090 260H180Z" fill="#082414" stroke="#2cae5d" stroke-width="2"/>
-<text x="600" y="288" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="3" fill="#aaffc9" filter="url(#glow)">KEEP LEARNING  //  KEEP BUILDING</text>
+<text x="600" y="276" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="4" fill="#62ff9e">THANK YOU FOR STOPPING BY</text>
 </svg>
