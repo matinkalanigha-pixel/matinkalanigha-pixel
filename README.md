@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:0F172A,100:2563EB&height=230&section=header&text=MATIN&fontSize=72&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%7C%20Robotics&descAlignY=60&animation=fadeIn" width="100%" alt="Matin profile header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=5200&pause=1700&color=38BDF8&center=true&vCenter=true&width=700&lines=Python+%7C+C+%7C+C%2B%2B;Linux+%26+Open+Source;Artificial+Intelligence+%26+Machine+Learning;Robotics+%26+Simulation;Creating+%2E+Experimenting+%2E+Improving;Building+Projects+That+Matter" alt="Animated typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=5200&pause=1700&color=38BDF8&center=true&vCenter=true&width=700&fadeOut=true&fadeOutDelay=900&lines=Python+%7C+C+%7C+C%2B%2B;Linux+%26+Open+Source;Artificial+Intelligence+%26+Machine+Learning;Robotics+%26+Simulation;Creating+%2E+Experimenting+%2E+Improving;Building+Projects+That+Matter" alt="Animated typing introduction"/>
 
 <br/>
 
@@ -16,17 +16,15 @@
 
 ## 👨‍💻 About Me
 
-Hey! I'm Matin — a developer who enjoys turning curious ideas into real, working projects.
+Hi! I'm Matin, a programmer with a strong interest in software development and technology.
 
-I work mainly with **Python, C, and C++** on **Linux**, and I'm especially interested in:
-- 🤖 **Artificial Intelligence** — experimenting with intelligent systems and practical AI tools.
-- ⚽ **Robotics & Simulation** — exploring strategy, decision-making, and simulated environments.
-- 🕷️ **Creative Software Projects** — building tools, automation, browser utilities, and visual experiments.
+I have experience working with **C, C++, and Python**, and I use **Linux** as my primary development environment.
 
-I learn by building, testing, breaking things, and improving them. I value understanding how things work under the hood—not just making them run.
+I'm always exploring new technologies, improving my programming skills, and learning how things work under the hood.
 
-**Always curious. Always building.**
+I enjoy solving problems, experimenting with ideas, and turning concepts into working software.
 
+**Keep Learning. Keep Building.**
 ---
 
 ## 🛠️ Tech Stack
