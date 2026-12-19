@@ -1,11 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
 <title id="title">Matin — Matrix developer workstation</title>
-<desc id="desc">A Matrix-style pixel-art workstation with a code editor where the C, C++ and Python line is typed character by character by a green cursor.</desc>
+<desc id="desc">A Matrix-style pixel-art workstation with every line of the code editor typed once, then left visible.</desc>
 <defs>
  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07150c"/><stop offset="1" stop-color="#010503"/></linearGradient>
  <linearGradient id="monitor" x2="0" y2="1"><stop stop-color="#0a2918"/><stop offset="1" stop-color="#031008"/></linearGradient>
  <pattern id="scan" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 5.5H6" stroke="#2a8a4e" opacity=".18"/></pattern>
  <filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="typedLine1" clipPathUnits="userSpaceOnUse"><rect x="350" y="62" width="0" height="20"><animate attributeName="width" from="0" to="500" dur="1.4s" fill="freeze"/></rect></clipPath>
+ <clipPath id="typedLine2" clipPathUnits="userSpaceOnUse"><rect x="370" y="82" width="0" height="20"><animate attributeName="width" from="0" to="500" dur="1.4s" begin="1.6s" fill="freeze"/></rect></clipPath>
+ <clipPath id="typedLine3" clipPathUnits="userSpaceOnUse"><rect x="370" y="102" width="0" height="20"><animate attributeName="width" from="0" to="500" dur="1.4s" begin="3.2s" fill="freeze"/></rect></clipPath>
+ <clipPath id="typedLine4" clipPathUnits="userSpaceOnUse"><rect x="370" y="122" width="0" height="20"><animate attributeName="width" from="0" to="500" dur="1.4s" begin="4.8s" fill="freeze"/></rect></clipPath>
+ <clipPath id="typedLine5" clipPathUnits="userSpaceOnUse"><rect x="390" y="142" width="0" height="20"><animate attributeName="width" from="0" to="500" dur="1.4s" begin="6.4s" fill="freeze"/></rect></clipPath>
+ <clipPath id="typedLine6" clipPathUnits="userSpaceOnUse"><rect x="390" y="162" width="0" height="20"><animate attributeName="width" from="0" to="500" dur="1.4s" begin="8s" fill="freeze"/></rect></clipPath>
+ <clipPath id="typedLine7" clipPathUnits="userSpaceOnUse"><rect x="390" y="182" width="0" height="20"><animate attributeName="width" from="0" to="500" dur="1.4s" begin="9.6s" fill="freeze"/></rect></clipPath>
 </defs>
 <rect width="1200" height="360" rx="18" fill="url(#bg)"/><rect width="1200" height="360" rx="18" fill="url(#scan)"/>
 <g font-family="monospace" font-size="14" fill="#39ff8c" opacity=".55">
@@ -26,19 +33,17 @@
 <rect x="302" y="58" width="35" height="145" fill="#07170d"/>
 <g font-family="monospace" font-size="13">
  <g fill="#478b5e" text-anchor="end"><text x="329" y="79">01</text><text x="329" y="99">02</text><text x="329" y="119">03</text><text x="329" y="139">04</text><text x="329" y="159">05</text><text x="329" y="179">06</text><text x="329" y="199">07</text></g>
- <text x="350" y="79" fill="#8be9fd">class <tspan fill="#f1fa8c">Developer</tspan>:</text>
- <text x="370" y="99" fill="#f8f8f2">languages = </text>
- <clipPath id="typedLanguage"><rect x="463" y="82" width="0" height="22"><animate attributeName="width" values="0;180;180;0" keyTimes="0;0.48;0.82;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
- <text x="463" y="99" fill="#f1fa8c" clip-path="url(#typedLanguage)">["C", "C++", "Python"]</text>
- <rect x="463" y="86" width="7" height="15" rx="1" fill="#70ff9f">
-  <animate attributeName="x" values="463;643;643;463" keyTimes="0;0.48;0.82;1" dur="8s" repeatCount="indefinite"/>
-  <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.48;0.82;0.99;1" dur="8s" repeatCount="indefinite"/>
+ <text x="350" y="79" fill="#8be9fd" clip-path="url(#typedLine1)">class <tspan fill="#f1fa8c">Developer</tspan>:</text>
+ <text x="370" y="99" fill="#f8f8f2" clip-path="url(#typedLine2)">languages = </text>
+ <text x="463" y="99" fill="#f1fa8c" clip-path="url(#typedLine2)">["C", "C++", "Python"]</text>
+ <text x="370" y="119" fill="#f8f8f2" clip-path="url(#typedLine3)">platform = <tspan fill="#f1fa8c">"Linux"</tspan></text>
+ <text x="370" y="139" fill="#ff79c6" clip-path="url(#typedLine4)">def <tspan fill="#50fa7b">build</tspan>(idea):</text>
+ <text x="390" y="159" fill="#f8f8f2" clip-path="url(#typedLine5)">code = <tspan fill="#8be9fd">write</tspan>(idea)</text>
+ <text x="390" y="179" fill="#f8f8f2" clip-path="url(#typedLine6)">tests = <tspan fill="#8be9fd">run_tests</tspan>(code)</text>
+ <text x="390" y="199" fill="#f1fa8c" clip-path="url(#typedLine7)">return improve(code, tests)</text>
+ <rect x="610" y="186" width="7" height="15" rx="1" fill="#70ff9f" opacity="0">
+  <animate attributeName="opacity" values="1;0;1" dur=".8s" begin="11s" repeatCount="indefinite"/>
  </rect>
- <text x="370" y="119" fill="#f8f8f2">platform = <tspan fill="#f1fa8c">"Linux"</tspan></text>
- <text x="370" y="139" fill="#ff79c6">def <tspan fill="#50fa7b">build</tspan>(idea):</text>
- <text x="390" y="159" fill="#f8f8f2">code = <tspan fill="#8be9fd">write</tspan>(idea)</text>
- <text x="390" y="179" fill="#f8f8f2">tests = <tspan fill="#8be9fd">run_tests</tspan>(code)</text>
- <text x="390" y="199" fill="#f1fa8c">return improve(code, tests)</text>
 </g>
 <rect x="350" y="203" width="8" height="2" fill="#5dffa0"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
 <!-- monitor stand -->
