@@ -1,58 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
-<title id="title">Matin — Pixel coder at work</title>
-<desc id="desc">A pixel-art programmer seen from behind, seated at a desk and coding on a computer with a clearly visible keyboard. The back of the programmer's hoodie says Thanks for visiting.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Matin — Developer coding at his workstation</title>
+<desc id="desc">A pixel-art developer seen from behind, sitting in a chair and actively typing on a keyboard while looking at a code editor. The hoodie has Thanks for visiting written across the back.</desc>
 <defs>
- <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07130c"/><stop offset="1" stop-color="#010503"/></linearGradient>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07150c"/><stop offset="1" stop-color="#010503"/></linearGradient>
  <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" fill="none" stroke="#1d6339" stroke-width=".5" opacity=".24"/></pattern>
  <filter id="glow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1200" height="280" rx="18" fill="url(#bg)"/><rect width="1200" height="280" rx="18" fill="url(#grid)"/>
-<g fill="#35ff89" opacity=".5" font-family="monospace" font-size="13">
- <text x="40" y="35">01001010 01100001 01110110</text><text x="875" y="36">while (learning) { build(); }</text>
- <text x="48" y="245">sudo make progress</text><text x="945" y="245">return 0;</text>
-</g>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<g fill="#35ff89" opacity=".5" font-family="monospace" font-size="13"><text x="42" y="34">01001010 01100001 01110110</text><text x="900" y="34">while (learning) { build(); }</text><text x="45" y="270">sudo make progress</text><text x="980" y="270">return 0;</text></g>
 <!-- monitor -->
-<rect x="700" y="25" width="350" height="145" rx="8" fill="#020805" stroke="#37e879" stroke-width="3"/>
-<rect x="712" y="38" width="326" height="118" fill="#071b10"/>
-<g font-family="monospace" font-size="13" fill="#67ff9d">
- <text x="728" y="63">$ python3 project.py</text><text x="728" y="88" fill="#a4ffc4">def create_something():</text><text x="746" y="111" fill="#d5ffe3">keep_learning()</text><text x="746" y="134" fill="#d5ffe3">keep_building()</text>
- <rect x="728" y="141" width="8" height="3" fill="#65ff9e"><animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/></rect>
+<rect x="665" y="22" width="390" height="164" rx="9" fill="#020805" stroke="#37e879" stroke-width="3"/>
+<rect x="677" y="34" width="366" height="140" fill="#071b10"/>
+<rect x="677" y="34" width="366" height="22" fill="#10271a"/>
+<circle cx="691" cy="45" r="4" fill="#ff6058"/><circle cx="705" cy="45" r="4" fill="#ffc145"/><circle cx="719" cy="45" r="4" fill="#39d66f"/>
+<text x="860" y="49" text-anchor="middle" font-family="monospace" font-size="10" fill="#b9f8ce">main.cpp — Visual Studio Code</text>
+<g font-family="monospace" font-size="13">
+ <text x="692" y="78" fill="#8be9fd">#include <tspan fill="#f1fa8c">&lt;iostream&gt;</tspan></text>
+ <text x="692" y="101" fill="#ff79c6">int <tspan fill="#50fa7b">main</tspan>() {</text>
+ <text x="714" y="124" fill="#f8f8f2">std::cout &lt;&lt; <tspan fill="#f1fa8c">"Hello, world!"</tspan>;</text>
+ <text x="714" y="147" fill="#f8f8f2">return <tspan fill="#bd93f9">0</tspan>;</text>
+ <text x="692" y="168" fill="#ff79c6">}</text>
 </g>
-<path d="M840 170H910L928 188H822Z" fill="#176238" stroke="#39e879" stroke-width="2"/>
-<!-- desktop and keyboard -->
-<path d="M230 202H1070L1100 229H200Z" fill="#0d321c" stroke="#39d978" stroke-width="2"/>
-<g transform="translate(755 193)" stroke="#58ed91" stroke-width="1">
- <path d="M0 0H255L280 27H-25Z" fill="#06110a"/>
+<rect x="692" y="170" width="7" height="2" fill="#64ff9e"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
+<path d="M830 186H900L915 203H815Z" fill="#176238" stroke="#39e879" stroke-width="2"/>
+<!-- desk top -->
+<path d="M175 214H1090L1120 241H150Z" fill="#0d321c" stroke="#39d978" stroke-width="2"/>
+<!-- keyboard centered in front of coder, visible keycaps -->
+<g transform="translate(645 207)" stroke="#58ed91" stroke-width="1">
+ <path d="M0 0H310L333 30H-22Z" fill="#06110a"/>
  <g fill="#17482a">
-  <path d="M9 4h21v6H9zM35 4h21v6H35zM61 4h21v6H61zM87 4h21v6H87zM113 4h21v6H113zM139 4h21v6H139zM165 4h21v6H165zM191 4h21v6H191zM217 4h21v6H217z"/>
-  <path d="M3 13h24v6H3zM32 13h24v6H32zM61 13h24v6H61zM90 13h24v6H90zM119 13h24v6H119zM148 13h24v6H148zM177 13h24v6H177zM206 13h24v6H206z"/>
-  <path d="M38 22h145v3H38z"/>
+  <path d="M8 4h22v7H8zM35 4h22v7H35zM62 4h22v7H62zM89 4h22v7H89zM116 4h22v7H116zM143 4h22v7H143zM170 4h22v7H170zM197 4h22v7H197zM224 4h22v7H224zM251 4h22v7H251zM278 4h22v7H278z"/>
+  <path d="M4 14h27v7H4zM36 14h27v7H36zM68 14h27v7H68zM100 14h27v7H100zM132 14h27v7H132zM164 14h27v7H164zM196 14h27v7H196zM228 14h27v7H228zM260 14h27v7H260z"/>
+  <path d="M53 24h185v4H53z"/>
  </g>
- <g fill="#b7ffd0" font-family="monospace" font-size="5" stroke="none"><text x="15" y="9">Q</text><text x="41" y="9">W</text><text x="67" y="9">E</text><text x="93" y="9">R</text><text x="119" y="9">T</text><text x="145" y="9">Y</text><text x="171" y="9">U</text><text x="197" y="9">I</text><text x="223" y="9">O</text><text x="12" y="18">A</text><text x="41" y="18">S</text><text x="70" y="18">D</text><text x="99" y="18">F</text><text x="128" y="18">G</text><text x="157" y="18">H</text><text x="186" y="18">J</text><text x="215" y="18">K</text></g>
+ <g fill="#d1ffe1" font-family="monospace" font-size="5" stroke="none" text-anchor="middle"><text x="19" y="9">Q</text><text x="46" y="9">W</text><text x="73" y="9">E</text><text x="100" y="9">R</text><text x="127" y="9">T</text><text x="154" y="9">Y</text><text x="181" y="9">U</text><text x="208" y="9">I</text><text x="235" y="9">O</text><text x="262" y="9">P</text><text x="17" y="19">A</text><text x="49" y="19">S</text><text x="81" y="19">D</text><text x="113" y="19">F</text><text x="145" y="19">G</text><text x="177" y="19">H</text><text x="209" y="19">J</text><text x="241" y="19">K</text></g>
 </g>
-<!-- seated coder, viewed from behind -->
+<!-- chair behind seated developer -->
+<path d="M365 122Q365 98 390 98H590Q615 98 615 122V249H365Z" fill="#071c10" stroke="#1e8749" stroke-width="3"/>
+<path d="M450 248V281M530 248V281" stroke="#176238" stroke-width="12"/>
+<!-- coder, back view -->
 <g shape-rendering="crispEdges">
- <!-- hair/head back -->
- <path d="M460 48h100v15h15v58h-15v15h-100v-15h-15V63h15z" fill="#111b16" stroke="#3e9e62" stroke-width="2"/>
- <path d="M460 48h100v15h-100zM445 63h15v58h-15zM560 63h15v58h-15z" fill="#18271e"/>
- <!-- hoodie shoulders and back -->
- <path d="M405 143h35v-16h25v-16h90v16h25v16h35v83H405z" fill="#0b4024" stroke="#36d875" stroke-width="3"/>
- <path d="M465 111h90v32h-90z" fill="#12532f"/>
- <path d="M430 146h25v70h-25zM565 146h25v70h-25z" fill="#0a321d"/>
- <!-- hood seam -->
- <path d="M465 127h90M510 128v88" stroke="#47e985" stroke-width="2" fill="none"/>
- <!-- message on back -->
- <rect x="455" y="157" width="110" height="38" fill="#062313" stroke="#65ff9b" stroke-width="1.5"/>
- <text x="510" y="172" text-anchor="middle" font-family="monospace" font-size="10" font-weight="bold" fill="#c6ffda">THANKS FOR</text>
- <text x="510" y="185" text-anchor="middle" font-family="monospace" font-size="10" font-weight="bold" fill="#c6ffda">VISITING!</text>
- <!-- arms to keyboard -->
- <path d="M405 157h-35v33h35zM605 157h35v33h-35z" fill="#0b4024" stroke="#36d875" stroke-width="2"/>
- <path d="M370 184h65v14h-65zM575 184h65v14h-65z" fill="#c18b62"/>
+ <!-- head and hair seen from behind -->
+ <path d="M438 45H542V60H557V112H542V126H438V112H423V60H438Z" fill="#17251b" stroke="#4ba96a" stroke-width="2"/>
+ <path d="M438 45H542V61H438Z" fill="#25372b"/><path d="M423 61H438V111H423ZM542 61H557V111H542Z" fill="#101b14"/>
+ <!-- hoodie torso -->
+ <path d="M405 128H438V115H542V128H575V226H405Z" fill="#0b4928" stroke="#39df79" stroke-width="3"/>
+ <path d="M438 115Q490 145 542 115V143H438Z" fill="#126137"/>
+ <path d="M490 140V225" stroke="#4be989" stroke-width="2" opacity=".65"/>
+ <!-- clear back print -->
+ <rect x="428" y="157" width="124" height="42" rx="3" fill="#062313" stroke="#7affaa" stroke-width="1.5"/>
+ <text x="490" y="174" text-anchor="middle" font-family="monospace" font-size="11" font-weight="bold" fill="#d2ffe1">THANKS FOR</text>
+ <text x="490" y="189" text-anchor="middle" font-family="monospace" font-size="11" font-weight="bold" fill="#d2ffe1">VISITING!</text>
+ <!-- shoulders and bent arms reaching toward keyboard -->
+ <path d="M405 135L375 151L365 189L390 199L422 170Z" fill="#0b4928" stroke="#39df79" stroke-width="2"/>
+ <path d="M575 135L605 151L615 189L590 199L558 170Z" fill="#0b4928" stroke="#39df79" stroke-width="2"/>
+ <path d="M375 184L410 198L438 213L425 226L390 211L360 199Z" fill="#0b4928" stroke="#39df79" stroke-width="2"/>
+ <path d="M605 184L570 198L542 213L555 226L590 211L620 199Z" fill="#0b4928" stroke="#39df79" stroke-width="2"/>
+ <!-- hands resting over home row, tiny typing motion -->
+ <rect x="421" y="211" width="29" height="10" rx="3" fill="#c18b62"><animate attributeName="y" values="211;207;211" dur=".34s" repeatCount="indefinite"/></rect>
+ <rect x="530" y="211" width="29" height="10" rx="3" fill="#c18b62"><animate attributeName="y" values="207;211;207" dur=".34s" repeatCount="indefinite"/></rect>
 </g>
-<!-- desk front and chair -->
-<path d="M180 229H1120L1090 250H210Z" fill="#082414" stroke="#2cae5d" stroke-width="2"/>
-<path d="M455 236v32M565 236v32" stroke="#176238" stroke-width="12"/>
-<g font-family="monospace" text-anchor="middle" filter="url(#glow)">
- <text x="600" y="273" font-size="13" letter-spacing="3" fill="#aaffc9">THANKS FOR VISITING  //  KEEP BUILDING</text>
-</g>
+<path d="M150 241H1120L1090 260H180Z" fill="#082414" stroke="#2cae5d" stroke-width="2"/>
+<text x="600" y="288" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="3" fill="#aaffc9" filter="url(#glow)">KEEP LEARNING  //  KEEP BUILDING</text>
 </svg>
