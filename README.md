@@ -1,49 +1,30 @@
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B65,100:2196F3&height=200&section=header&text=MATIN&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20%7C%20ROBOTICS&descSize=15&descAlignY=60&animation=fadeIn" alt="Matin Header">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0F172A,100:2563EB&height=220&section=header&text=MATIN&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20AI%20%7C%20Robotics&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,40:0F172A,100:2563EB\&height=220\&section=header\&text=MATIN\&fontSize=70\&fontColor=FFFFFF\&fontAlignY=38\&desc=Developer%20%7C%20AI%20%7C%20Robotics\&descAlignY=58\&animation=fadeIn)" width="100%"/>
 
-<br>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=600&lines=Python+%7C+C+%7C+C%2B%2B;Linux+Enthusiast;Artificial+Intelligence;Robotics+%26+Simulation;Building+Things+That+Matter](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=600\&lines=Python+%7C+C+%7C+C%2B%2B;Linux+Enthusiast;Artificial+Intelligence;Robotics+%26+Simulation;Building+Things+That+Matter)" alt="Typing SVG"/>
 
-<a href="https://github.com/matinkalanigha-pixel">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Python+%7C+C+%7C+C%2B%2B;Linux+%7C+Artificial+Intelligence;Robotics+%7C+Software+Engineering;Building+Ideas+Into+Reality" alt="Typing SVG">
-</a>
+\<br/>
 
-<br>
+\<img src="[https://img.shields.io/badge/Focus-Artificial%20Intelligence-2563EB?style=for-the-badge](https://img.shields.io/badge/Focus-Artificial%20Intelligence-2563EB?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Platform-Linux-0F172A?style=for-the-badge&logo=linux](https://img.shields.io/badge/Platform-Linux-0F172A?style=for-the-badge\&logo=linux)"/> \<img src="[https://img.shields.io/badge/Code-Python%20%7C%20C%20%7C%20C++-1D4ED8?style=for-the-badge](https://img.shields.io/badge/Code-Python%20%7C%20C%20%7C%20C++-1D4ED8?style=for-the-badge)"/>
 
-<img src="https://img.shields.io/badge/Developer-Matin-0D1117?style=for-the-badge&labelColor=123B65" alt="Developer">
-<img src="https://img.shields.io/badge/Focus-Software%20%26%20AI-0D1117?style=for-the-badge&labelColor=123B65" alt="Focus">
-
-<br><br>
-
-</div>
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm Matin, a developer interested in building software, exploring artificial intelligence, and understanding how intelligent systems work.
-
-- 💻 Programming with Python, C and C++.
-- 🐧 Working with Linux and open-source technologies.
-- 🤖 Interested in artificial intelligence and robotics.
-- ⚙️ Exploring algorithms, automation and system development.
-- 🚀 Always experimenting with new ideas and personal projects.
+\<!-- Keep your existing About Me text here -->
 
 ---
 
-## 🧰 Tech Stack
+## 🛠️ Tech Stack
 
-<div align="center">
+\<div align="center">
 
-### Programming Languages
+\<img src="[https://skillicons.dev/icons?i=python,c,cpp,linux,bash,git,github,vscode,opencv,cmake&theme=dark](https://skillicons.dev/icons?i=python,c,cpp,linux,bash,git,github,vscode,opencv,cmake\&theme=dark)" />
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,bash&theme=dark" alt="Programming Languages">
-
-### Tools & Technologies
-
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github,cmake,qt,vscode&theme=dark" alt="Development Tools">
-
-</div>
+\</div>
 
 ---
 
@@ -51,24 +32,7 @@ I'm Matin, a developer interested in building software, exploring artificial int
 
 \<div align="center">
 
-\<table> \<tr> \<td width="50%" align="center"> \<a href="[https://github.com/matinkalanigha-pixel/rcj-soccer-sim](https://github.com/matinkalanigha-pixel/rcj-soccer-sim)"> \<img width="100%" src="[https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=rcj-soccer-sim&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel\&repo=rcj-soccer-sim\&theme=tokyonight\&hide_border=true)" alt="RCJ Soccer Simulation"> \</a> \</td>
-
-\<td width="50%" align="center"> \<a href="[https://github.com/matinkalanigha-pixel/telegram-group-bot](https://github.com/matinkalanigha-pixel/telegram-group-bot)"> \<img width="100%" src="[https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=telegram-group-bot&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel\&repo=telegram-group-bot\&theme=tokyonight\&hide_border=true)" alt="Telegram Group Bot"> \</a> \</td> \</tr>
-
-\<tr>
-\<td width="50%" align="center">
-\<a href="[https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES](https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES)">
-\<img width="100%" src="[https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=CRIMSON-ASCII-EYES&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel\&repo=CRIMSON-ASCII-EYES\&theme=tokyonight\&hide_border=true)" alt="CRIMSON ASCII EYES">
-\</a>
-\</td>
-
-\<td width="50%" align="center">
-\<a href="[https://github.com/matinkalanigha-pixel/Spider-Summary-Browser](https://github.com/matinkalanigha-pixel/Spider-Summary-Browser)">
-\<img width="100%" src="[https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=Spider-Summary-Browser&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel\&repo=Spider-Summary-Browser\&theme=tokyonight\&hide_border=true)" alt="Spider Summary Browser">
-\</a>
-\</td>
-\</tr>
-\</table>
+\<table> \<tr> \<td width="50%"> \<a href="[https://github.com/matinkalanigha-pixel/rcj-soccer-sim](https://github.com/matinkalanigha-pixel/rcj-soccer-sim)"> \<img width="100%" src="[https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=rcj-soccer-sim&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel\&repo=rcj-soccer-sim\&theme=tokyonight\&hide_border=true)" alt="RCJ Soccer Simulation"/> \</a> \</td> \<td width="50%"> \<a href="[https://github.com/matinkalanigha-pixel/telegram-group-bot](https://github.com/matinkalanigha-pixel/telegram-group-bot)"> \<img width="100%" src="[https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=telegram-group-bot&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel\&repo=telegram-group-bot\&theme=tokyonight\&hide_border=true)" alt="Telegram Group Bot"/> \</a> \</td> \</tr> \<tr> \<td width="50%"> \<a href="[https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES](https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES)"> \<img width="100%" src="[https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=CRIMSON-ASCII-EYES&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel\&repo=CRIMSON-ASCII-EYES\&theme=tokyonight\&hide_border=true)" alt="CRIMSON ASCII EYES"/> \</a> \</td> \<td width="50%"> \<a href="[https://github.com/matinkalanigha-pixel/Spider-Summary-Browser](https://github.com/matinkalanigha-pixel/Spider-Summary-Browser)"> \<img width="100%" src="[https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel&repo=Spider-Summary-Browser&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=matinkalanigha-pixel\&repo=Spider-Summary-Browser\&theme=tokyonight\&hide_border=true)" alt="Spider Summary Browser"/> \</a> \</td> \</tr> \</table>
 
 \</div>
 
@@ -76,56 +40,56 @@ I'm Matin, a developer interested in building software, exploring artificial int
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=matinkalanigha-pixel&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics">
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=matinkalanigha-pixel&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=matinkalanigha-pixel\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matinkalanigha-pixel&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=matinkalanigha-pixel&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=matinkalanigha-pixel\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
 
-</div>
+\</div>
 
 ---
 
 ## 🔥 Contribution Streak
 
-<div align="center">
+\<div align="center">
 
-<img src="https://streak-stats.demolab.com?user=matinkalanigha-pixel&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak">
+\<img src="[https://streak-stats.demolab.com?user=matinkalanigha-pixel&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=matinkalanigha-pixel\&theme=tokyonight\&hide_border=true)" width="75%"/>
 
-</div>
+\</div>
 
 ---
 
 ## 🏆 GitHub Trophies
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=matinkalanigha-pixel&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=4" alt="GitHub Trophies">
+\<img src="[https://github-profile-trophy.vercel.app/?username=matinkalanigha-pixel&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4](https://github-profile-trophy.vercel.app/?username=matinkalanigha-pixel\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=2\&column=4)" width="100%" alt="GitHub Trophies"/>
 
-</div>
+\</div>
 
 ---
 
 ## 📈 Contribution Graph
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=matinkalanigha-pixel&bg_color=0D1117&color=58A6FF&line=2196F3&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph">
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=matinkalanigha-pixel&bg_color=0d1117&color=38bdf8&line=2563eb&point=60a5fa&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=matinkalanigha-pixel\&bg_color=0d1117\&color=38bdf8\&line=2563eb\&point=60a5fa\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" width="100%" alt="Contribution Graph"/>
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## 👁️ Profile Views
 
-<img src="https://komarev.com/ghpvc/?username=matinkalanigha-pixel&label=PROFILE%20VIEWS&color=123B65&style=for-the-badge" alt="Profile Views">
+\<div align="center">
 
-<br><br>
+\<img src="[https://komarev.com/ghpvc/?username=matinkalanigha-pixel&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge](https://komarev.com/ghpvc/?username=matinkalanigha-pixel\&label=PROFILE%20VIEWS\&color=2563eb\&style=for-the-badge)" alt="Profile Views"/>
 
-### Thanks for visiting my profile! 👋
+\</div>
 
-**Building · Learning · Experimenting**
+\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2196F3,50:123B65,100:0D1117&height=100&section=footer" alt="Footer">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:0F172A,100:020617&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,50:0F172A,100:020617\&height=120\&section=footer)" width="100%"/>
 
-</div>
+\</div>
