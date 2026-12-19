@@ -96,7 +96,9 @@ I enjoy working with Python, C, and C++, exploring Linux, and developing project
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=matinkalanigha-pixel&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" width="100%" alt="GitHub trophies"/>
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+<img src="https://github-profile-trophy.vercel.app/?username=matinkalanigha-pixel&theme=tokyonight&row=1&column=6&margin-w=10" width="100%" alt="GitHub Trophies for matin"/>
+</a>
 
 </div>
 
@@ -106,7 +108,9 @@ I enjoy working with Python, C, and C++, exploring Linux, and developing project
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=matinkalanigha-pixel&bg_color=0d1117&color=38bdf8&line=2563eb&point=60a5fa&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
+<a href="https://github.com/matinkalanigha-pixel">
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=matinkalanigha-pixel&theme=tokyo-night&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity Graph"/>
+</a>
 
 </div>
 
