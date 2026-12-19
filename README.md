@@ -27,11 +27,21 @@ I enjoy solving problems, experimenting with ideas, and turning concepts into wo
 **Keep Learning. Keep Building.**
 ---
 
-## 🛠️ Tech Stack
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,linux,bash,git,github,vscode,opencv,cmake&theme=dark" alt="Technology stack"/>
+<a href="https://github.com/python/cpython" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" alt="Python"/></a>&nbsp;&nbsp;
+<a href="https://github.com/gcc-mirror/gcc" title="C / GCC"><img src="https://skillicons.dev/icons?i=c&theme=dark" height="48" alt="C"/></a>&nbsp;&nbsp;
+<a href="https://github.com/llvm/llvm-project" title="C++ / LLVM"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="48" alt="C++"/></a>&nbsp;&nbsp;
+<a href="https://github.com/torvalds/linux" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" height="48" alt="Linux"/></a>&nbsp;&nbsp;
+<a href="https://github.com/bminor/bash" title="Bash"><img src="https://skillicons.dev/icons?i=bash&theme=dark" height="48" alt="Bash"/></a>
+
+<br/><br/>
+
+<a href="https://github.com/git/git" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="48" alt="Git"/></a>&nbsp;&nbsp;
+<a href="https://github.com/github/docs" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="48" alt="GitHub"/></a>&nbsp;&nbsp;
+<a href="https://github.com/microsoft/vscode" title="Visual Studio Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="48" alt="Visual Studio Code"/></a>&nbsp;&nbsp;
+<a href="https://github.com/opencv/opencv" title="OpenCV"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" height="48" alt="OpenCV"/></a>&nbsp;&nbsp;
+<a href="https://github.com/Kitware/CMake" title="CMake"><img src="https://skillicons.dev/icons?i=cmake&theme=dark" height="48" alt="CMake"/></a>
 
 </div>
 
@@ -113,12 +123,12 @@ I enjoy solving problems, experimenting with ideas, and turning concepts into wo
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=matinkalanigha-pixel&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=matinkalanigha-pixel&label=VISITORS&labelColor=0B1220&color=0EA5E9&style=flat-square" alt="Profile visitors"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=pulse&color=0:0EA5E9,35:2563EB,70:1D4ED8,100:020617&height=190&section=footer&text=THANKS%20FOR%20VISITING&fontSize=28&fontColor=FFFFFF&fontAlignY=48&desc=KEEP%20LEARNING%20%7C%20KEEP%20BUILDING&descAlignY=68&descSize=14&animation=blinking" width="100%" alt="Profile footer"/>
+<img src="https://capsule-render.vercel.app/api?type=checkered&color=0:020617,35:064E3B,70:0F766E,100:020617&height=180&section=footer&text=0101%20%2F%2F%20THANKS%20FOR%20VISITING%20%2F%2F%201010&fontSize=22&fontColor=E6FFF5&fontAlignY=43&desc=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20CODE%20%7C%20CREATE%20%7C%20REPEAT&descAlignY=68&descSize=14&animation=twinkling" width="100%" alt="Pixel matrix themed animated profile footer"/>
 
 </div>
