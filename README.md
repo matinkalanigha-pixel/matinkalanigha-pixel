@@ -22,7 +22,6 @@ I'm always exploring new technologies, improving my programming skills, and lear
 
 I enjoy solving problems, experimenting with ideas, and turning concepts into working software.
 
-
 ---
 
 <div align="center">
@@ -41,9 +40,24 @@ I enjoy solving problems, experimenting with ideas, and turning concepts into wo
 <a href="https://github.com/microsoft/vscode" title="Visual Studio Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="48" alt="Visual Studio Code"/></a>&nbsp;
 <a href="https://github.com/opencv/opencv" title="OpenCV"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" height="48" alt="OpenCV"/></a>&nbsp;
 <a href="https://github.com/Kitware/CMake" title="CMake"><img src="https://skillicons.dev/icons?i=cmake&theme=dark" height="48" alt="CMake"/></a>
-<a href="https://github.com/ohmyzsh/ohmyzsh" title="zsh"><img src="https://skillicons.dev/icons?i=zsh&theme=dark" height="48" alt="zsh"/></a>
+<a href="https://github.com/ohmyzsh/ohmyzsh" title="zsh"><img src="https://cdn.simpleicons.org/zsh/FFFFFF" height="48" alt="zsh logo in white for visibility on dark backgrounds"/></a>
 
 </div>
+
+---
+
+## Featured Projects
+
+A selection of projects I've been working on:
+
+| Project | Description |
+|---|---|
+| [Spider Summary Browser](https://github.com/matinkalanigha-pixel/Spider-Summary-Browser) | A Python desktop web reader with an animated spider, page-text extraction, and extractive summaries. |
+| [CRIMSON ASCII EYES](https://github.com/matinkalanigha-pixel/CRIMSON-ASCII-EYES) | An interactive ASCII graphics project using Python, NumPy, and Pygame, with procedural eye rendering and mouse tracking. |
+| [Kali-Style-ZSH](https://github.com/matinkalanigha-pixel/Kali-Style-ZSH) | A Kali-inspired Zsh configuration for Linux, featuring a two-line prompt, useful aliases, and backup and restore support. |
+| [Telegram Group Bot](https://github.com/matinkalanigha-pixel/telegram-group-bot) | A Python Telegram bot for group moderation, configurable filters, custom commands, and SQLite storage. |
+
+[Browse all repositories](https://github.com/matinkalanigha-pixel?tab=repositories)
 
 ---
 
