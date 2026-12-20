@@ -41,7 +41,7 @@ I enjoy solving problems, experimenting with ideas, and turning concepts into wo
 <a href="https://github.com/microsoft/vscode" title="Visual Studio Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="48" alt="Visual Studio Code"/></a>&nbsp;
 <a href="https://github.com/opencv/opencv" title="OpenCV"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" height="48" alt="OpenCV"/></a>&nbsp;
 <a href="https://github.com/Kitware/CMake" title="CMake"><img src="https://skillicons.dev/icons?i=cmake&theme=dark" height="48" alt="CMake"/></a>
-<a href="https://github.com/ohmyzsh/ohmyzsh" title="zsh"><img src="https://skillicons.dev/icons?i=zsh&theme=dark" height="48" alt="zsh"/></a>
+<a href="https://github.com/ohmyzsh/ohmyzsh" title="zsh"><img src="https://cdn.simpleicons.org/zsh/FFFFFF" height="48" alt="zsh logo in white for visibility on dark backgrounds"/></a>
 
 </div>
 
