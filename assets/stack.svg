@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="142" viewBox="0 0 1000 142" role="img" aria-labelledby="title desc">
+  <title id="title">Core technologies</title>
+  <desc id="desc">Four understated technology tiles for C, C++, Python, and Linux.</desc>
+  <rect width="1000" height="142" rx="16" fill="#10181a"/>
+  <rect x="1" y="1" width="998" height="140" rx="15" fill="none" stroke="#2c3c3e"/>
+  <text x="28" y="31" fill="#a8d5c5" font-family="monospace" font-size="11" letter-spacing="2.5">CORE TOOLKIT</text>
+  <g transform="translate(28 48)">
+    <rect width="222" height="68" rx="10" fill="#172326" stroke="#344842"/>
+    <text x="20" y="43" fill="#a8d5c5" font-family="monospace" font-weight="700" font-size="28">C</text>
+    <text x="67" y="40" fill="#d9e3de" font-family="monospace" font-size="14" letter-spacing="1">C LANGUAGE</text>
+  </g>
+  <g transform="translate(266 48)">
+    <rect width="222" height="68" rx="10" fill="#172326" stroke="#344842"/>
+    <text x="18" y="43" fill="#a8d5c5" font-family="monospace" font-weight="700" font-size="27">C++</text>
+    <text x="91" y="40" fill="#d9e3de" font-family="monospace" font-size="14" letter-spacing="1">C PLUS PLUS</text>
+  </g>
+  <g transform="translate(504 48)">
+    <rect width="222" height="68" rx="10" fill="#172326" stroke="#344842"/>
+    <text x="18" y="43" fill="#a8d5c5" font-family="monospace" font-weight="700" font-size="24">Py</text>
+    <text x="69" y="40" fill="#d9e3de" font-family="monospace" font-size="14" letter-spacing="1">PYTHON</text>
+  </g>
+  <g transform="translate(742 48)">
+    <rect width="230" height="68" rx="10" fill="#172326" stroke="#344842"/>
+    <path d="M20 24L33 17L46 24V40L33 47L20 40Z" fill="none" stroke="#a8d5c5" stroke-width="2"/>
+    <text x="63" y="40" fill="#d9e3de" font-family="monospace" font-size="14" letter-spacing="1">LINUX</text>
+  </g>
+</svg>
