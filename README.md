@@ -1,74 +1,108 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&duration=3000&pause=1000&color=E53935&center=true&vCenter=true&width=600&lines=MATIN+%2F%2F+DEVELOPER;C+%2F+C%2B%2B+%2F+PYTHON;LINUX+ENVIRONMENT" alt="MATIN Developer" />
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/pixel-coding-terminal.svg?v=20261219-6" width="100%" alt="Animated pixel-art coding terminal"/></a>
 
-<br>
+<img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/matrix-typing.svg?v=20261219-4" width="100%" alt="Animated Matrix-style terminal introduction"/>
 
-<code>matin@linux:~$ whoami</code>
+<br/>
 
-**Programmer | Linux User | Software Developer**
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=E53935)](https://github.com/matinkalanigha-pixel)
-[![C](https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=E53935)](https://en.cppreference.com/w/c)
-[![C++](https://img.shields.io/badge/C++-0D1117?style=flat-square&logo=cplusplus&logoColor=E53935)](https://en.cppreference.com/w/)
-[![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=E53935)](https://www.python.org/)
-[![Linux](https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=E53935)](https://www.kernel.org/)
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Explore projects and technologies"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/matrix-status.svg" width="100%" alt="Animated Matrix-style focus, Linux platform and programming languages panels"/></a>
 
 </div>
 
 ---
 
-## `01` // ABOUT
+## 👨‍💻 About Me
 
-I'm Matin, a programmer working with C, C++, and Python.
+Hi! I'm Matin, a programmer working with **C, C++, and Python**.
 
-Linux is my primary development environment.
+I use **Linux** as my development environment and have hands-on experience working with it.
 
-I build software, experiment with ideas, and work on projects involving programming, desktop applications, and local AI.
+I'm always exploring new technologies, improving my programming skills, and learning how things work under the hood.
 
----
-
-## `02` // PROJECTS
-
-Selected projects and experiments.
-
-| Project | Description |
-| :--- | :--- |
-| [Kali-Style-ZSH](https://github.com/matinkalanigha-pixel/Kali-Style-ZSH) | Lightweight Kali-inspired Zsh configuration |
-| [Spider-Summary-Browser](https://github.com/matinkalanigha-pixel/Spider-Summary-Browser) | Desktop web-reading and summarization tool |
-| [GUI-Collection](https://github.com/matinkalanigha-pixel/GUI-Collection) | Collection of graphical interfaces and visual experiments |
-| [BAYNERI](https://github.com/matinkalanigha-pixel/BAYNERI) | C++/Qt text and binary converter |
-| [telegram-group-bot](https://github.com/matinkalanigha-pixel/telegram-group-bot) | Python-based Telegram group management bot |
-| [watchlab](https://github.com/matinkalanigha-pixel/watchlab) | Fork and contribution to a blockchain balance monitoring tool |
+I enjoy solving problems, experimenting with ideas, and turning concepts into working software.
 
 ---
-
-## `03` // GITHUB STATISTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=matinkalanigha-pixel&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E53935&text_color=C9D1D9&icon_color=E53935&include_all_commits=true" />
+<a href="https://github.com/python/cpython" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" alt="Python"/></a>&nbsp;
+<a href="https://github.com/gcc-mirror/gcc" title="C / GCC"><img src="https://skillicons.dev/icons?i=c&theme=dark" height="48" alt="C"/></a>&nbsp;
+<a href="https://github.com/llvm/llvm-project" title="C++ / LLVM"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="48" alt="C++"/></a>&nbsp;
+<a href="https://github.com/torvalds/linux" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" height="48" alt="Linux"/></a>&nbsp;
+<a href="https://github.com/ubuntu" title="Ubuntu on GitHub"><img src="https://cdn.simpleicons.org/ubuntu/E95420" height="48" alt="Ubuntu"/></a>&nbsp;
+<a href="https://github.com/bminor/bash" title="Bash"><img src="https://skillicons.dev/icons?i=bash&theme=dark" height="48" alt="Bash"/></a>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=matinkalanigha-pixel&theme=dark&hide_border=true&background=0D1117&ring=E53935&fire=E53935&currStreakLabel=E53935" />
+<br/>
+
+<a href="https://github.com/git/git" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="48" alt="Git"/></a>&nbsp;
+<a href="https://github.com/github/docs" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="48" alt="GitHub"/></a>&nbsp;
+<a href="https://github.com/microsoft/vscode" title="Visual Studio Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="48" alt="Visual Studio Code"/></a>&nbsp;
+<a href="https://github.com/opencv/opencv" title="OpenCV"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" height="48" alt="OpenCV"/></a>&nbsp;
+<a href="https://github.com/Kitware/CMake" title="CMake"><img src="https://skillicons.dev/icons?i=cmake&theme=dark" height="48" alt="CMake"/></a>
+<a href="https://github.com/ohmyzsh/ohmyzsh" title="zsh"><img src="https://cdn.simpleicons.org/zsh/FFFFFF" height="48" alt="zsh logo in white for visibility on dark backgrounds"/></a>
 
 </div>
 
 ---
 
-## `04` // CONTRIBUTION GRAPH
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=matinkalanigha-pixel&bg_color=0D1117&color=C9D1D9&line=E53935&point=FFFFFF&area=true&hide_border=true" />
+<a href="https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits" title="Browse repositories and source code">
+<img height="190" src="https://github-readme-stats.vercel.app/api?username=matinkalanigha-pixel&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&custom_title=GitHub%20Overview" alt="GitHub overview statistics"/>
+</a>
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse all repositories">
+<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matinkalanigha-pixel&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&card_width=380" alt="Most used programming languages"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories">BROWSE REPOSITORIES ↗</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits">EXPLORE SOURCE CODE ↗</a>
 
 </div>
 
 ---
 
+## [🔥 Contribution Streak](https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits)
+
 <div align="center">
 
-<code>END OF FILE // MATIN</code>
+<a href="https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits" title="See commits authored by Matin">
+<img src="https://streak-stats.demolab.com?user=matinkalanigha-pixel&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=2563EB&currStreakLabel=58A6FF" width="82%" alt="GitHub contribution streak - click to view profile"/>
+</a>
+
+<a href="https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits">VIEW COMMIT HISTORY ↗</a>
+
+</div>
+
+---
+
+## [📈 Contribution Graph](https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits)
+
+<div align="center">
+
+<a href="https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits" title="Open Matin’s commit history">
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=matinkalanigha-pixel&theme=tokyo-night&area=true&hide_border=true&custom_title=Contribution%20Activity&color=58A6FF&line=2563EB&point=0EA5E9" width="100%" alt="GitHub contribution activity graph - click to view profile"/>
+</a>
+
+<a href="https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits">BROWSE ALL COMMITS ↗</a>
+
+</div>
+
+<div align="center">
+
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/pixel-coder-footer.svg" width="100%" alt="Single Matrix-style monitor displaying a thank-you message"/></a>
+
+<br/>
+
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories">REPOSITORIES ↗</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits">COMMIT HISTORY ↗</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://github.com/matinkalanigha-pixel?tab=stars">STARRED PROJECTS ↗</a>
 
 </div>
