@@ -1,14 +1,16 @@
 <div align="center">
 
-<img src="https://github.com/matinkalanigha-pixel.png" width="130" height="130" alt="Matin's avatar" style="border-radius:50%; border: 2px solid #00FF41; box-shadow: 0 0 18px #00FF41;"/>
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/pixel-coding-terminal.svg" width="100%" alt="Animated pixel-art coding terminal"/></a>
+
+<img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/matrix-typing.svg" width="100%" alt="Animated Matrix-style terminal introduction"/>
 
 <br/>
 
-<a href="https://github.com/matinkalanigha-pixel?tab=repositories">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00FF41&background=0D1117&center=true&vCenter=true&width=700&height=70&lines=Hi,+I'm+Matin;C+%2F+C%2B%2B+%2F+Python+%2F+Linux;root@matin:~$+./build_the_future" alt="Typing intro"/>
-</a>
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Explore projects and technologies"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/matrix-status.svg" width="100%" alt="Focus, Linux platform and programming languages panels"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=120&section=header&text=MATRIX%20MODE%20ON&fontColor=00FF41&fontSize=28&fontAlignY=40&animation=fadeIn" width="100%" alt="Header banner"/>
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=140&section=header&text=MATIN&fontColor=00FF41&fontSize=56&fontAlignY=45&animation=fadeIn" width="100%" alt="Header banner"/>
 
 </div>
 
