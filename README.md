@@ -2,15 +2,11 @@
 
 <a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse Matin's repositories"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/pixel-coding-terminal.svg" width="100%" alt="Animated pixel-art coding terminal"/></a>
 
-<img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/matrix-typing.svg" width="100%" alt="Animated Matrix-style terminal introduction"/>
+<img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/matrix-typing.svg" width="100%" alt="Animated terminal introduction"/>
 
 <br/>
 
 <a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Explore projects and technologies"><img src="https://raw.githubusercontent.com/matinkalanigha-pixel/matinkalanigha-pixel/main/assets/matrix-status.svg" width="100%" alt="Focus, Linux platform and programming languages panels"/></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=140&section=header&text=MATIN&fontColor=00FF41&fontSize=56&fontAlignY=45&animation=fadeIn" width="100%" alt="Header banner"/>
 
 </div>
 
@@ -20,21 +16,29 @@
 
 Hi! I'm **Matin**, a programmer working with **C, C++, and Python**.
 
-I use **Linux** as my main development environment and enjoy learning how things work under the hood.
+I use **Linux** as my development environment and have hands-on experience working with it.
 
-I like solving problems, experimenting with ideas, and turning concepts into working software.
+I'm always exploring new technologies, improving my programming skills, and learning how things work under the hood.
 
-```
-> wake up, Matin...
-> the Matrix has you...
-> follow the white rabbit 🐇
-```
+I enjoy solving problems, experimenting with ideas, and turning concepts into working software.
 
 ---
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,linux,bash,git,github,vscode,opencv,cmake&theme=dark" alt="Tech stack"/>
+<a href="https://github.com/python/cpython" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" alt="Python"/></a>&nbsp;
+<a href="https://github.com/gcc-mirror/gcc" title="C / GCC"><img src="https://skillicons.dev/icons?i=c&theme=dark" height="48" alt="C"/></a>&nbsp;
+<a href="https://github.com/llvm/llvm-project" title="C++ / LLVM"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="48" alt="C++"/></a>&nbsp;
+<a href="https://github.com/torvalds/linux" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" height="48" alt="Linux"/></a>&nbsp;
+<a href="https://github.com/bminor/bash" title="Bash"><img src="https://skillicons.dev/icons?i=bash&theme=dark" height="48" alt="Bash"/></a>
+
+<br/>
+
+<a href="https://github.com/git/git" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="48" alt="Git"/></a>&nbsp;
+<a href="https://github.com/github/docs" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="48" alt="GitHub"/></a>&nbsp;
+<a href="https://github.com/microsoft/vscode" title="Visual Studio Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="48" alt="Visual Studio Code"/></a>&nbsp;
+<a href="https://github.com/opencv/opencv" title="OpenCV"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" height="48" alt="OpenCV"/></a>&nbsp;
+<a href="https://github.com/Kitware/CMake" title="CMake"><img src="https://skillicons.dev/icons?i=cmake&theme=dark" height="48" alt="CMake"/></a>
 
 </div>
 
@@ -44,8 +48,12 @@ I like solving problems, experimenting with ideas, and turning concepts into wor
 
 <div align="center">
 
-<img height="190" src="https://github-readme-stats.vercel.app/api?username=matinkalanigha-pixel&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&custom_title=GitHub%20Overview&bg_color=0D1117&title_color=00FF41&text_color=00CC33&icon_color=00FF41&ring_color=00FF41" alt="GitHub overview statistics"/>
-<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matinkalanigha-pixel&layout=compact&langs_count=8&hide_border=true&card_width=380&bg_color=0D1117&title_color=00FF41&text_color=00CC33" alt="Most used languages"/>
+<a href="https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits" title="Browse commits">
+<img height="190" src="https://github-readme-stats.vercel.app/api?username=matinkalanigha-pixel&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&custom_title=GitHub%20Overview" alt="GitHub overview statistics"/>
+</a>
+<a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse all repositories">
+<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matinkalanigha-pixel&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&card_width=380" alt="Most used programming languages"/>
+</a>
 
 <br/>
 
@@ -61,7 +69,9 @@ I like solving problems, experimenting with ideas, and turning concepts into wor
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=matinkalanigha-pixel&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00CC33&dates=00CC33&stroke=00FF41" width="82%" alt="Contribution streak"/>
+<a href="https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits" title="See commits authored by Matin">
+<img src="https://streak-stats.demolab.com?user=matinkalanigha-pixel&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=2563EB&currStreakLabel=58A6FF" width="82%" alt="GitHub contribution streak"/>
+</a>
 
 <a href="https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits">VIEW COMMIT HISTORY ↗</a>
 
@@ -73,7 +83,9 @@ I like solving problems, experimenting with ideas, and turning concepts into wor
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=matinkalanigha-pixel&bg_color=0D1117&color=00FF41&line=00CC33&point=FFFFFF&area=true&area_color=00FF41&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
+<a href="https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits" title="Open commit history">
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=matinkalanigha-pixel&theme=tokyo-night&area=true&hide_border=true&custom_title=Contribution%20Activity&color=58A6FF&line=2563EB&point=0EA5E9" width="100%" alt="GitHub contribution activity graph"/>
+</a>
 
 <a href="https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits">BROWSE ALL COMMITS ↗</a>
 
@@ -81,11 +93,11 @@ I like solving problems, experimenting with ideas, and turning concepts into wor
 
 ---
 
-## 👀 Profile Views
+## 👀 Profile View
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=matinkalanigha-pixel&style=for-the-badge&color=00FF41&labelColor=0D1117&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=matinkalanigha-pixel&style=flat-square&color=2563EB&labelColor=0D1117&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
@@ -97,11 +109,11 @@ I like solving problems, experimenting with ideas, and turning concepts into wor
 
 **Ready to build and defend the future together? Let's connect and create something amazing!**
 
-<a href="https://github.com/matinkalanigha-pixel"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0D1117&color=00FF41" alt="GitHub"/></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=0D1117&color=00FF41" alt="Email"/></a>
+<a href="https://github.com/matinkalanigha-pixel"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:000000&height=100&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:0A0A0A&height=120&section=footer" width="100%" alt="Footer wave"/>
 
 </div>
