@@ -22,6 +22,12 @@ I'm always exploring new technologies, improving my programming skills, and lear
 
 I enjoy solving problems, experimenting with ideas, and turning concepts into working software.
 
+01001001 01010010 01000001 01001110
+
+11011000 10100111 11011000 10111001 11011000 10111110
+
+01001000 01101111 01101101 01100101
+
 ---
 
 <div align="center">
