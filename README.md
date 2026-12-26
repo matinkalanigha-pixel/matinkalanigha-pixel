@@ -16,7 +16,7 @@
 
 Hi! I'm Matin, a programmer working with **C, C++, and Python**.
 
-I use **Linux** as my development environment and have hands-on experience working with it.
+I use **Linux** as my primary development environment and have practical experience with it.
 
 I'm always exploring new technologies, improving my programming skills, and learning how things work under the hood.
 
