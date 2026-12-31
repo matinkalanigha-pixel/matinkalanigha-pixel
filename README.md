@@ -53,10 +53,10 @@ I enjoy solving problems, experimenting with ideas, and turning concepts into wo
 <div align="center">
 
 <a href="https://github.com/search?q=author%3Amatinkalanigha-pixel&type=commits" title="Browse repositories and source code">
-<img height="190" src="https://github-readme-stats.vercel.app/api?username=matinkalanigha-pixel&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&custom_title=GitHub%20Overview" alt="GitHub overview statistics"/>
+<img height="190" src="./assets/github-stats.svg" alt="GitHub overview statistics"/>
 </a>
 <a href="https://github.com/matinkalanigha-pixel?tab=repositories" title="Browse all repositories">
-<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matinkalanigha-pixel&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&card_width=380" alt="Most used programming languages"/>
+<img height="190" src="./assets/top-languages.svg" alt="Most used programming languages"/>
 </a>
 
 <br/>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="190" viewBox="0 0 380 190" role="img" aria-labelledby="title desc">
+  <title id="title">Top programming languages</title>
+  <desc id="desc">The local top languages card is ready and will be populated from public repository language data by GitHub Actions.</desc>
+  <rect x="0.5" y="0.5" width="379" height="189" rx="9" fill="#1a1b27" stroke="#414868"/>
+  <rect x="18" y="18" width="4" height="22" rx="2" fill="#bb9af7"/>
+  <text x="34" y="34" fill="#c0caf5" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700">TOP LANGUAGES</text>
+  <circle cx="342" cy="29" r="4" fill="#9ece6a"/>
+  <text x="353" y="33" fill="#9ece6a" font-family="Segoe UI, Ubuntu, sans-serif" font-size="9" text-anchor="end">AUTO</text>
+  <path d="M18 52H362" stroke="#292e42"/>
+  <text x="190" y="91" fill="#bb9af7" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" text-anchor="middle">LANGUAGE DATA READY</text>
+  <text x="190" y="116" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" text-anchor="middle">Your language breakdown will appear here</text>
+  <text x="190" y="136" fill="#565f89" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10" text-anchor="middle">after the first successful workflow run.</text>
+  <path d="M18 158H362" stroke="#292e42"/>
+  <text x="18" y="176" fill="#565f89" font-family="Segoe UI, Ubuntu, sans-serif" font-size="9">LOCAL SVG  •  DAILY UPDATE  •  GITHUB ACTIONS</text>
+</svg>
