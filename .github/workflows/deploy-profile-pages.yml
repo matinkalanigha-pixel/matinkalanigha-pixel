@@ -6,7 +6,7 @@ on:
       - main
     paths:
       - "index.html"
-      - "assets/matin-github-hero-smooth.gif"
+      - "assets/hooded-wolf-guardian.gif"
       - "assets/github-stats.svg"
       - "assets/top-languages.svg"
       - ".github/workflows/deploy-profile-pages.yml"
